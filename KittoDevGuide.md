@@ -11,6 +11,7 @@ Basic material
   * [Models](Models)
   * [Views](Views)
   * [Data-based views](DataView)
+
 Controllers
   * [Panel-based controllers](Panel)
   * [List](List)
@@ -20,6 +21,7 @@ Controllers
   * [Tool controllers](Tool)
   * [ChangePassword](ChangePassword)
   * [Login](Login)
+
 Features
   * [Macros](Macros)
   * [Localization](Localization)
