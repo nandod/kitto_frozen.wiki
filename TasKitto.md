@@ -1,6 +1,6 @@
 # TasKitto #
 
-![http://wiki.kitto.googlecode.com/git/TasKitto.png](http://wiki.kitto.googlecode.com/git/TasKitto.png)
+![https://github.com/nandod/kitto/blob/wiki/TasKitto.png](https://github.com/nandod/kitto/blob/wiki/TasKitto.png)
 
 TasKitto is a sample application that manages a database of a few tables modeling a simple task tracking application. Use it together with the other example applications to explore Kitto and its features, or as a starting point for your own applications.
 
@@ -30,7 +30,7 @@ The features of Kitto used by TasKitto are:
   * Lookups on dynamic and fixed lists of values.
   * Master/Detail display and edit forms.
 
-![http://wiki.kitto.googlecode.com/git/TasKitto_2.png](http://wiki.kitto.googlecode.com/git/TasKitto_2.png)
+![https://github.com/nandod/kitto/blob/wiki/TasKitto_2.png](https://github.com/nandod/kitto/blob/wiki/TasKitto_2.png)
 
 # Testing #
 

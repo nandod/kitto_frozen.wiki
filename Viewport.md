@@ -11,6 +11,6 @@ Controller: Viewport
 
 And here's the result:
 
-![http://wiki.kitto.googlecode.com/git/Viewport.png](http://wiki.kitto.googlecode.com/git/Viewport.png)
+![https://github.com/nandod/kitto/blob/wiki/Viewport.png](https://github.com/nandod/kitto/blob/wiki/Viewport.png)
 
 As you can see the entire space of the web page (identified by the red square) is filled.

@@ -1,4 +1,4 @@
-![http://wiki.kitto.googlecode.com/git/Kitto_architecture.png](http://wiki.kitto.googlecode.com/git/Kitto_architecture.png)
+![https://github.com/nandod/kitto/blob/wiki/Kitto_architecture.png](https://github.com/nandod/kitto/blob/wiki/Kitto_architecture.png)
 
 Right now, Kitto is only at the beginning of its life, but...
 
@@ -16,7 +16,7 @@ Kitto is an engine for creating data-driven web applications. This means that Ki
 
 As such, Kitto is not a general-purpose tool for creating web sites.
 
-![http://wiki.kitto.googlecode.com/git/Kitto_detailed.png](http://wiki.kitto.googlecode.com/git/Kitto_detailed.png)
+![https://github.com/nandod/kitto/blob/wiki/Kitto_detailed.png](https://github.com/nandod/kitto/blob/wiki/Kitto_detailed.png)
 
 A Kitto application is based on a set of text files in yaml format called the Metadata. Metadata contains the mapped database objects (Models), the user interface descriptions (Views and Layouts) and the general configuration parameters such as database connection. A Kitto application may as well contain business rules and controllers (custom user interface elements) written in Delphi.
 

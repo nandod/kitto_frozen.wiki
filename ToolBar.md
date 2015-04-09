@@ -34,6 +34,6 @@ Folder: User
 
 This is the result:
 
-![http://wiki.kitto.googlecode.com/git/ToolBar.png](http://wiki.kitto.googlecode.com/git/ToolBar.png)
+![https://github.com/nandod/kitto/blob/wiki/ToolBar.png](https://github.com/nandod/kitto/blob/wiki/ToolBar.png)
 
 As you can see into the image, the same MainMenu is rendered as a ToolBar (red highlighted) and a TreePanel (blue highlighted).

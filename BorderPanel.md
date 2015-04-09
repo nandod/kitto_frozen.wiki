@@ -2,7 +2,7 @@
 
 A controller that hosts up to 5 other controllers in a "border" layout.
 
-![http://wiki.kitto.googlecode.com/git/BorderPanel.png](http://wiki.kitto.googlecode.com/git/BorderPanel.png)
+![https://github.com/nandod/kitto/blob/wiki/BorderPanel.png](https://github.com/nandod/kitto/blob/wiki/BorderPanel.png)
 
 Here's an example:
 
@@ -44,6 +44,6 @@ SubView:
 
 And here's the result:
 
-![http://wiki.kitto.googlecode.com/git/BorderPanelExample.png](http://wiki.kitto.googlecode.com/git/BorderPanelExample.png)
+![https://github.com/nandod/kitto/blob/wiki/BorderPanelExample.png](https://github.com/nandod/kitto/blob/wiki/BorderPanelExample.png)
 
 As you can see in the `WestView` above, each sub-controller can in turn host other controllers, and so on. You can try to "comment" (just add a leading dot or otherwise alter the name) the `NorthView` and see what happens.

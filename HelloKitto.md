@@ -1,6 +1,6 @@
 # Hello Kitto #
 
-![http://wiki.kitto.googlecode.com/git/HelloKitto.png](http://wiki.kitto.googlecode.com/git/HelloKitto.png)
+![https://github.com/nandod/kitto/blob/wiki/HelloKitto.png](https://github.com/nandod/kitto/blob/wiki/HelloKitto.png)
 
 HelloKitto is a sample application that you can use to explore the Kitto way of doing things, understand the basic concepts behind the framework, get ideas and copy-paste snippets for your own experimentations.
 
