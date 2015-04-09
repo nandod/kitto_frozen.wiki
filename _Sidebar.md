@@ -1,4 +1,4 @@
-  * [Kitto at a glance](KittoAtAGlance.md)
+  * [Kitto at a glance](Kitto-at-a-glance.md)
   * [Getting started](KittoGettingStarted.md)
   * Setup
     * [Development: Delphi](KittoConfigurationDelphi.md)
