@@ -1,6 +1,3 @@
-## Kitto Documentation Index ##
-Work In Progress. Check back often or better subscribe to our [feeds](http://code.google.com/p/kitto/feeds).
-
   * [Kitto at a glance](KittoAtAGlance.md)
   * [Getting started](KittoGettingStarted.md)
   * Setup
