@@ -2,13 +2,13 @@
 
 The DataView (a view with `Type: Data`) is a special kind of view that is data-bound. In a data-driven Kitto application, it's the most common type of view.
 
-Data in kitto applications is conveyed through [Models](Models.md). You might want to have a look at what a model is and how model relationships work before going on with data views.
+Data in kitto applications is conveyed through [Models](Models). You might want to have a look at what a model is and how model relationships work before going on with data views.
 
 ## Data views and controllers ##
 
 A data view can currently use two kinds of controllers:
-  * [List](List.md) displays a list of records in a grid that can be paginated, filtered and grouped.
-  * [Form](Form.md) displays a form for viewing or editing a single record, using a customizable field layout.
+  * [List](List) displays a list of records in a grid that can be paginated, filtered and grouped.
+  * [Form](Form) displays a form for viewing or editing a single record, using a customizable field layout.
 
 Other controllers for data views, such as the Chart controller, are being designed and developed.
 
@@ -27,4 +27,4 @@ Among the typical properties of a view table:
   * `DefaultFilter`: An optional SQL predicate that will be used as fixed filter for displayed records. May contain macros, which allows to create filters based on the authenticated user or other variables.
   * `Controller`: Contains all controller-related properties; see the documentation of each controller for details.
 
-Other things you can configure in a view table are grouping and filtering, used by the [List controller](List.md).
+Other things you can configure in a view table are grouping and filtering, used by the [List controller](List).

@@ -1,6 +1,6 @@
 # Views and Controllers #
 
-In Kitto, a View is a user interface unit; it might be a page or panel, a tabbed panel, a tree, a toolbar, a list or grid panel, and so on. Often, a view is linked to underlying data from the database, in which case it is a more specific concept, a [DataView](DataView.md).
+In Kitto, a View is a user interface unit; it might be a page or panel, a tabbed panel, a tree, a toolbar, a list or grid panel, and so on. Often, a view is linked to underlying data from the database, in which case it is a more specific concept, a [DataView](DataView).
 
 In all cases, a View uses a Controller that renders it. While a View is a pure metadata object (implemented by a Delphi class that encapsulates the tree of nodes), a Controller is a Delphi class that generates Javascript and JSON code to render the user interface and manage user interaction through AJAX calls. Kitto controllers use ExtPascal and ExtJS to perform their job.
 
@@ -72,8 +72,8 @@ Here is a list of currently available controllers. Keep in mind that new control
 
 | **Name** | **Description** |
 |:---------|:----------------|
-| [Window](Window.md) | Displays a window with a border and specified size that will host other views |
-| [Viewport](Viewport.md) | Hosts other views in a region that fills the entire browser surface and resizes with it |
+| [Window](Window) | Displays a window with a border and specified size that will host other views |
+| [Viewport](Viewport) | Hosts other views in a region that fills the entire browser surface and resizes with it |
 
 The above are top-level controllers, that is controllers that can rendere autonomously. All other types of controllers need to be (ultimately) nested inside one of these two. You must use one of these to render the Home view.
 
@@ -82,17 +82,17 @@ Other predefined controllers:
 | **Name** | **Description** |
 |:---------|:----------------|
 | BorderPanel | Hosts from 1 to 5 subviews in a border layout (NorthView, SouthView, WestView, EastView, CenterView). |
-| TreePanel | Renders a [TreeView](TreeView.md) (a special kind of view that is a tree of subviews) as a visual tree. Useful for menus. |
+| TreePanel | Renders a [TreeView](TreeView) (a special kind of view that is a tree of subviews) as a visual tree. Useful for menus. |
 | TabPanel | Shows subviews as tabbed panels. |
-| ToolBar | Renders a [TreeView](TreeView.md) as a set of buttons with potentially multi-level menus. |
+| ToolBar | Renders a [TreeView](TreeView) as a set of buttons with potentially multi-level menus. |
 | StatusBar | The classic status bar for messages and info. |
 
-Data-bound controllers (all need to render a [DataView](DataView.md)):
+Data-bound controllers (all need to render a [DataView](DataView)):
 
 | **Name** | **Description** |
 |:---------|:----------------|
-| [List](List.md) | Renders a list of records. |
-| [Form](Form.md) | Renders a single record (optionally allowing used editing). |
+| [List](List) | Renders a list of records. |
+| [Form](Form) | Renders a single record (optionally allowing used editing). |
 
 Action controllers are meant to perform operations rather than render something; views using these controllers are usually rendered as buttons or other clickable elements that launch the server-side code embedded inside the controller. Often you create custom controllers to be used this way, but Kitto includes several predefined controllers of this type that you can use or inherit from:
 

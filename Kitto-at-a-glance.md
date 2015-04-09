@@ -42,4 +42,4 @@ Kitto integrates with other tools to implement some of its features:
   * [Apache](http://httpd.apache.org/) as a web server, and [FastCGI](http://www.fastcgi.com/) as the communication protocol.
   * [dxgettext](http://dxgettext.po.dk/) for localization.
 
-For more information, please read the [Getting started](KittoGettingStarted.md) guide, download the source code and the examples, and if you have doubts just ask!
+For more information, please read the [Getting started](KittoGettingStarted) guide, download the source code and the examples, and if you have doubts just ask!

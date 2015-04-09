@@ -1,6 +1,6 @@
 # A Tool controller to merge data into PDF document #
 
-This is a specific [DownloadFile](DownloadFile.md) Tool controller that creates a PDF file starting from a predefined PDF file, using the data of the selected record visible in the [Panel](Panel.md) based controller, and send it to the client browser.
+This is a specific [DownloadFile](DownloadFile) Tool controller that creates a PDF file starting from a predefined PDF file, using the data of the selected record visible in the [Panel](Panel) based controller, and send it to the client browser.
 
 **Prerequisites**:
 

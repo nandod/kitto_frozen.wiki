@@ -146,7 +146,7 @@ If your application doesn't show in the browser window when you launch it, or yo
 
 ---
 
-You must add two aliases for each of your Kitto applications (in production, usually a single alias is enough, as explained [here](KittoDeployment.md).
+You must add two aliases for each of your Kitto applications (in production, usually a single alias is enough, as explained [here](KittoDeployment).
 
 Your Apache configuration is done. Save your changes and restart Apache.
 

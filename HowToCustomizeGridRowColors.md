@@ -1,6 +1,6 @@
 ### How to color grid rows in the List controller based on custom conditions? ###
 
-You can customize the background color of grid rows in the [List](List.md) controller in several ways, depending on the complexity of your needs.
+You can customize the background color of grid rows in the [List](List) controller in several ways, depending on the complexity of your needs.
 
 The easiest way is to define a `Colors` subnode at the model field or view field level (view field level, as usual, has precedence). The following example defines yellow as a color for rows in which the EMailAddress field matches the given regular expression, and red for all other rows.
 

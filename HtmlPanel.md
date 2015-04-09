@@ -9,4 +9,4 @@ Controller: HtmlPanel
   Html: <p><img src="%IMAGE(kitto_logo_150)%" width="150" height="47">}}}
 ```
 
-The `Html` node supports [Macros](Macros.md).
+The `Html` node supports [Macros](Macros).

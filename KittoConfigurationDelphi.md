@@ -6,7 +6,7 @@ This document describes Kitto's standard conventions for setting up Delphi, and 
 
 For a quick startup of a new application, you can just:
 
-  1. Copy the directory structure of [HelloKitto](HelloKitto.md) or another example application;
+  1. Copy the directory structure of [HelloKitto](HelloKitto) or another example application;
   1. Open the project file and save it under a new name;
   1. Edit Config.yaml and start creating your own metadata files.
 
@@ -100,7 +100,7 @@ By default, the System Home is the first existing path in the following list (re
   1. ..\..\..\Home\
   1. %KITTO%\Home\
 
-If none of the paths above exists, then the Application Home is assumed. This allows you to prepare a zero-configuration setup in which the System and Application Home paths are merged in the default Application Home. As explained [here](KittoDeployment.md), a typical deployment directory looks like this:
+If none of the paths above exists, then the Application Home is assumed. This allows you to prepare a zero-configuration setup in which the System and Application Home paths are merged in the default Application Home. As explained [here](KittoDeployment), a typical deployment directory looks like this:
 
   * HelloKitto
 > > HelloKitto.exe

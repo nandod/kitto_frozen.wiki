@@ -1,8 +1,8 @@
 # GridPanel #
 
-The GridPanel is a [DataPanelLeaf](DataPanelLeaf.md) controller and as such inherits all its base class' capabilities. For example, you can put ToolViews in a GridPanel.
+The GridPanel is a [DataPanelLeaf](DataPanelLeaf) controller and as such inherits all its base class' capabilities. For example, you can put ToolViews in a GridPanel.
 
-By default, the grid panel is used by the [List](List.md) controller as the main data display area and by the [Form](Form.md) controller to display detail records. It consists of a standard data grid linked to a ViewTable (see [DataView](DataView.md)) and a toolbar with standard operations (such as add, view/edit, delete and refresh) and optional custom actions.
+By default, the grid panel is used by the [List](List) controller as the main data display area and by the [Form](Form) controller to display detail records. It consists of a standard data grid linked to a ViewTable (see [DataView](DataView)) and a toolbar with standard operations (such as add, view/edit, delete and refresh) and optional custom actions.
 
 The grid may be either a plain grid or a grouped grid with a drill-down feature, as required.
 

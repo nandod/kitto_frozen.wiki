@@ -4,10 +4,10 @@ Many controllers in Kitto are panel-based. These controllers use the ExtJS Panel
 
 Among the controllers to which the information presented here applies are:
 
-  * [TabPanel](TabPanel.md), [BorderPanel](BorderPanel.md), [HTMLPanel](HTMLPanel.md), [AccordionPanel](AccordionPanel.md) and so on.
-  * [List](List.md), [Form](Form.md), [GridPanel](GridPanel.md), [ChartPanel](ChartPanel.md) and all data panels.
+  * [TabPanel](TabPanel), [BorderPanel](BorderPanel), [HTMLPanel](HTMLPanel), [AccordionPanel](AccordionPanel) and so on.
+  * [List](List), [Form](Form), [GridPanel](GridPanel), [ChartPanel](ChartPanel) and all data panels.
 
-Any custom controller that you might want to build, as long as it ultimately inherits from `TKExtPanelControllerBase`, will get the same features. Another way to say it is that apart from the [Window](Window.md), [Viewport](Viewport.md) and the tool controllers, everything else is a panel-based controller.
+Any custom controller that you might want to build, as long as it ultimately inherits from `TKExtPanelControllerBase`, will get the same features. Another way to say it is that apart from the [Window](Window), [Viewport](Viewport) and the tool controllers, everything else is a panel-based controller.
 
 ## Tools ##
 
@@ -41,4 +41,4 @@ ToolViews:
 
 The example above will render a button with the text (or tooltip) "Download a file" and the "download" icon (one of Kitto's predefined icons, located under `Home\Resources`) that, when clicked, serves the specified file. By inheriting from the DownloadFile controller you can serve a file or stream built on-demand.
 
-See the documentation for [Tool](Tool.md)s controllers, for more details.
+See the documentation for [Tool](Tool)s controllers, for more details.

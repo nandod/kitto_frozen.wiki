@@ -1,11 +1,11 @@
 # ReportBuilder Tool controller #
 
-This is a specific [DownloadFile](DownloadFile.md) Tool controller that builds a PDF file thorought ReportBuilder engine, using the data actually visible in the [Panel](Panel.md) based controller, and send it to the client browser.
+This is a specific [DownloadFile](DownloadFile) Tool controller that builds a PDF file thorought ReportBuilder engine, using the data actually visible in the [Panel](Panel) based controller, and send it to the client browser.
 It's necessary to specify some parameters to format the output, like the ReportBuilder File Template (rtm).
 
 **Prerequisites**:
 Add Kitto.Ext.ReportBuilderTools, to UseKitto.pas.
-The ReportBuilder Tool is included only in the [Kitto Enterprise](KittoEntComponents.md) version. ReportBuilder must be the [Enterprise Version](https://www.digital-metaphors.com/products/enterprise.html) because Kitto uses DADE and RAP technologies of ReportBuilder.
+The ReportBuilder Tool is included only in the [Kitto Enterprise](KittoEntComponents) version. ReportBuilder must be the [Enterprise Version](https://www.digital-metaphors.com/products/enterprise.html) because Kitto uses DADE and RAP technologies of ReportBuilder.
 
 **How to build reports**
 

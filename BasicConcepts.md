@@ -58,7 +58,7 @@ The multi-lihe values continue until the text is outdented again. You can also u
 
 ## Macros ##
 
-Kitto supports macros, in the form of strings surrounded by %s, just about everywhere, and particularly in yaml values. See [this page](Macros.md) for a list of available macros and instructions on how to add your own.
+Kitto supports macros, in the form of strings surrounded by %s, just about everywhere, and particularly in yaml values. See [this page](Macros) for a list of available macros and instructions on how to add your own.
 
 ## Metadata directory structure ##
 
@@ -90,13 +90,13 @@ List of first-level config nodes (click on node names for details):
 | **Name** | **Type** | **Description** |
 |:---------|:---------|:----------------|
 | AppTitle | String | Application title |
-| [Databases](Config_Databases.md) | Subnode | Database connections |
-| [Auth](Config_Auth.md) | Subnode | User authentication settings |
-| [AccessControl](Config_AccessControl.md) | Subnode | Access control (user privileges) settings |
-| [HomeView](Views.md) | String/Subnode | Specifies the view to display at application startup (or after login if user authentication is enabled) |
-| [Ext](Config_Ext.md) | Subnode | ExtPascal- and ExtJS-related settings |
-| [Log](Config_Log.md) | Subnode | Logging-related settings |
-| [FastCGI](Config_FastCGI.md) | Subnode | Settings such as the TCP port to use and the session timeout |
+| [Databases](Config_Databases) | Subnode | Database connections |
+| [Auth](Config_Auth) | Subnode | User authentication settings |
+| [AccessControl](Config_AccessControl) | Subnode | Access control (user privileges) settings |
+| [HomeView](Views) | String/Subnode | Specifies the view to display at application startup (or after login if user authentication is enabled) |
+| [Ext](Config_Ext) | Subnode | ExtPascal- and ExtJS-related settings |
+| [Log](Config_Log) | Subnode | Logging-related settings |
+| [FastCGI](Config_FastCGI) | Subnode | Settings such as the TCP port to use and the session timeout |
 | LanguageId | String | Default user interface language (such as en) |
 | Charset | String | Default charset (normally utf-8) |
 | JavaScriptLibraries | List | Optional libreries to include |
@@ -145,4 +145,4 @@ LanguageId: it
 Charset: utf-8
 ```
 
-Next step: Understanding [Views](Views.md).
+Next step: Understanding [Views](Views).

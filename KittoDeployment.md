@@ -10,7 +10,7 @@ Plus, you need to provide the System Home directory. While during development th
 
 # Configuring the web server #
 
-Then you need to configure the Apache web server following the steps detailed [here](KittoConfigurationApache.md). Remember to take care of:
+Then you need to configure the Apache web server following the steps detailed [here](KittoConfigurationApache). Remember to take care of:
 
   * Installing ExtJS and CodePress.
   * Installing and configuring mod\_fastcgi.so.
@@ -19,4 +19,4 @@ Then you need to configure the Apache web server following the steps detailed [h
 
 # Additional steps #
 
-There are additional steps you can take in deployment, such as enabling HTTP compression or SSL cryptography in the web server. As Kitto uses [http://code.google.com/p/extpascal/](ExtPascal.md) for its FastCGI implementation, you can refer to [ExtPascal's documentation for advanced configuration topics](http://extpascal.googlecode.com/files/ExtPascal-Advanced-Configuration-eng-v6.pdf), keeping in mind Kitto's special aspects.
+There are additional steps you can take in deployment, such as enabling HTTP compression or SSL cryptography in the web server. As Kitto uses [http://code.google.com/p/extpascal/](ExtPascal) for its FastCGI implementation, you can refer to [ExtPascal's documentation for advanced configuration topics](http://extpascal.googlecode.com/files/ExtPascal-Advanced-Configuration-eng-v6.pdf), keeping in mind Kitto's special aspects.

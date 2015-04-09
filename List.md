@@ -2,9 +2,9 @@
 
 Displays a list of records of a data view, with options for grouping, filtering, viewing, editing and deleting records.
 
-The List controller inherits from the [BorderPanel](BorderPanel.md), and by default it renders a built-in filter panel in its north region and a [GridPanel](GridPanel.md) in its center region. You can add other controllers in the other regions or override the center region if you want to add to or replace the grid with something else (say, a [ChartPanel](ChartPanel.md) or the forthcoming [MultiCardPanel](MultiCardPanel.md). Currently you cannot override the north region if you use filters (see below).
+The List controller inherits from the [BorderPanel](BorderPanel), and by default it renders a built-in filter panel in its north region and a [GridPanel](GridPanel) in its center region. You can add other controllers in the other regions or override the center region if you want to add to or replace the grid with something else (say, a [ChartPanel](ChartPanel) or the forthcoming [MultiCardPanel](MultiCardPanel). Currently you cannot override the north region if you use filters (see below).
 
-Here is an example that display a grid and a chart inside an [AccordionPanel](AccordionPanel.md):
+Here is an example that display a grid and a chart inside an [AccordionPanel](AccordionPanel):
 
 ```
 Type: Data
@@ -137,4 +137,4 @@ Example of a complex filter with column layout:
 
 ```
 
-See the documentation for [GridPanel](GridPanel.md), [ChartPanel](ChartPanel.md) and other data panels for more details on what you can do inside a !List controller.
+See the documentation for [GridPanel](GridPanel), [ChartPanel](ChartPanel) and other data panels for more details on what you can do inside a !List controller.

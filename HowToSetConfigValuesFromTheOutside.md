@@ -29,4 +29,4 @@ Auth: DB
     Password: %FILE(%HOME_PATH%.password.local)%
 ```
 
-For more details, see the [Macros](Macros.md) page.
+For more details, see the [Macros](Macros) page.

@@ -1,6 +1,6 @@
 # ChartPanel (Kitto Enterprise only) #
 
-The ChartPanel is a [DataPanelLeaf](DataPanelLeaf.md) controller and as such inherits all its base class' capabilities. For example, you can put ToolViews in a ChartPanel.
+The ChartPanel is a [DataPanelLeaf](DataPanelLeaf) controller and as such inherits all its base class' capabilities. For example, you can put ToolViews in a ChartPanel.
 
 The ChartPanel is usually contained in a List controller (which provides filtering capability) and displays its ViewTable's records as a chart.
 

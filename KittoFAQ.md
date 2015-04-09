@@ -14,24 +14,24 @@ _They are probably trying to run as a service, which Kitto does when started und
 
 ## Models and Data Access ##
 
-  * [Can I use more than one database at a time?](MultipleDatabases.md)
-  * [How to disable editing for single fields](HowToDisableFields.md)
-  * [How to upload files to the database](HowToUploadFilesToTheDatabase.md)
+  * [Can I use more than one database at a time?](MultipleDatabases)
+  * [How to disable editing for single fields](HowToDisableFields)
+  * [How to upload files to the database](HowToUploadFilesToTheDatabase)
 
 ## User Interface ##
 
-  * [How to customize view labels and icons](HowToCustomizeLabelsAndIcons.md)
-  * [How to customize grid row colors](HowToCustomizeGridRowColors.md)
-  * [How to display blob fields and external files as images](HowToDisplayFieldsAsImages.md)
-  * [Kitto demos are very desktop-like. How can you make it look and feel more webby?](DesktopLikeLookAndFeel.md)
-  * [Can I style my applications through CSS?](CanIUseCss.md)
-  * [How do I configure a List controller's edit window?](HowToConfigureEditWindow.md)
+  * [How to customize view labels and icons](HowToCustomizeLabelsAndIcons)
+  * [How to customize grid row colors](HowToCustomizeGridRowColors)
+  * [How to display blob fields and external files as images](HowToDisplayFieldsAsImages)
+  * [Kitto demos are very desktop-like. How can you make it look and feel more webby?](DesktopLikeLookAndFeel)
+  * [Can I style my applications through CSS?](CanIUseCss)
+  * [How do I configure a List controller's edit window?](HowToConfigureEditWindow)
 
 ## Authentication and Access Control ##
 
-  * [How to use a custom table for user names and passwords ](CustomUserTable.md)
+  * [How to use a custom table for user names and passwords ](CustomUserTable)
 
 ## Miscellaneous features ##
 
-  * [How to set config and metadata values from external files](HowToSetConfigValuesFromTheOutside.md)
-  * [Can I open a view in a new tab?](OpenViewInNewTab.md)
+  * [How to set config and metadata values from external files](HowToSetConfigValuesFromTheOutside)
+  * [Can I open a view in a new tab?](OpenViewInNewTab)

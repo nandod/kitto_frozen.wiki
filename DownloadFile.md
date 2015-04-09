@@ -31,9 +31,9 @@ ToolViews:
 ```
 
 Other Download Tool controllers inherits from DownloadFile and can build on the fly a specific file to download:
-  * [ExportTextTool](ExportTextTool.md) To generate a Text file
-  * [ExportCSVTool](ExportCSVTool.md) To generate a CSV file
-  * [ExportExcelTool](ExportExcelTool.md) To generate an Excel file via ADO
-  * [MergePDFTool](MergePDFTool.md) To generate a PDF file with merge capabilities
-  * [FOPTool](FOPTool.md) To generate a PDF file using Apache FOP
-  * [ReportBuilderTool](ReportBuilderTool.md) To generate a PDF file using ReportBuilder engine
+  * [ExportTextTool](ExportTextTool) To generate a Text file
+  * [ExportCSVTool](ExportCSVTool) To generate a CSV file
+  * [ExportExcelTool](ExportExcelTool) To generate an Excel file via ADO
+  * [MergePDFTool](MergePDFTool) To generate a PDF file with merge capabilities
+  * [FOPTool](FOPTool) To generate a PDF file using Apache FOP
+  * [ReportBuilderTool](ReportBuilderTool) To generate a PDF file using ReportBuilder engine

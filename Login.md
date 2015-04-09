@@ -32,7 +32,7 @@ Controller: Login
   ExtraHeight: 180
 ```
 
-As you can see in the example above, the Login controller hosts a [BorderPanel](BorderPanel.md) which allows you to integrate other controllers in it, such as an [HtmlPanel](HtmlPanel.md).
+As you can see in the example above, the Login controller hosts a [BorderPanel](BorderPanel) which allows you to integrate other controllers in it, such as an [HtmlPanel](HtmlPanel).
 
 Here is an example of a login view defined inline in `Config.yaml`:
 

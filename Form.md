@@ -1,6 +1,6 @@
 # Form controller #
 
-Displays a single record of a data view. It is usually called by a [List](List.md) controller when the user selects a record to view or edit, or creates a new record, but it can be used in stand-alone manner in special cases, such as insert-only forms, or editing data in single-record tables.
+Displays a single record of a data view. It is usually called by a [List](List) controller when the user selects a record to view or edit, or creates a new record, but it can be used in stand-alone manner in special cases, such as insert-only forms, or editing data in single-record tables.
 
 ## Fields and editors ##
 

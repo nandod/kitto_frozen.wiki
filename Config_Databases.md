@@ -74,4 +74,4 @@ Databases:
 
 ### AfterOpenCommandText ###
 
-If specified, the value of `Connection/!AfterOpenCommandText` is executed as a SQL command each time a connection is made. Useful if special connection setup is needed. The command text may contain [macros](Macros.md).
+If specified, the value of `Connection/!AfterOpenCommandText` is executed as a SQL command each time a connection is made. Useful if special connection setup is needed. The command text may contain [macros](Macros).

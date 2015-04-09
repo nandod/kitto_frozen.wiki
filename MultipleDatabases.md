@@ -1,6 +1,6 @@
 # Database Routing #
 
-Kitto allows you to work with more than one databases at a time through the database routing feature. The basic use of this feature is explained [here](Models.md).
+Kitto allows you to work with more than one databases at a time through the database routing feature. The basic use of this feature is explained [here](Models).
 
 ## Database routing at the View level ##
 
@@ -20,7 +20,7 @@ Database routing is enabled in other places, always through the same syntax. The
 | `Config.yaml/AccessControl` | For database-based access controllers, defines the database holding the AC data. |
 |:----------------------------|:---------------------------------------------------------------------------------|
 | `Config.yaml/Auth` | For database-based authenticators, defines the database holding the auth data (user names and passwords, generally.|
-| DynaList filters in a [List](List.md) controller| You can fetch the list of values for a list filter from a different database if nedded. |
+| DynaList filters in a [List](List) controller| You can fetch the list of values for a list filter from a different database if nedded. |
 
 Generally, you can use database routing everywhere a database connection is implied.
 

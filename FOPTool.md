@@ -1,6 +1,6 @@
 # FOP (Formatted Object Processor) Tool controller #
 
-This is a specific [DownloadFile](DownloadFile.md) Tool controller that builds a PDF or RTF file using the data actually visible in the [Panel](Panel.md) based controller, and send it to the client browser.
+This is a specific [DownloadFile](DownloadFile) Tool controller that builds a PDF or RTF file using the data actually visible in the [Panel](Panel) based controller, and send it to the client browser.
 
 **Prerequisites**:
 

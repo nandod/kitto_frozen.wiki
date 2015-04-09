@@ -1,6 +1,6 @@
 ## Custom user table ##
 
-If you are using the DB Authenticator as explained [here](Config_Auth.md) and [here](http://www.ethea.it/docs/kitto/en/ref/TKDBAuthenticator.html) you can customize the SQL query used by the authenticator to fetch user data. This is useful in two kinds of (potentially overlapping) scenarios.
+If you are using the DB Authenticator as explained [here](Config_Auth) and [here](http://www.ethea.it/docs/kitto/en/ref/TKDBAuthenticator.html) you can customize the SQL query used by the authenticator to fetch user data. This is useful in two kinds of (potentially overlapping) scenarios.
 
   1. You have an existing (legacy) database with its user/password table which you want to keep and use in your Kitto application.
   1. You want to select additional user data that you then use in views, etc.
