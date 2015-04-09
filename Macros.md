@@ -1,5 +1,3 @@
-# Macros #
-
 Kitto allows you to put macros in yaml files. A macro is a symbol that is later expanded to (meaning replaced with) its actual meaning. Macros can be used in place of variables, to make certain parts of your definitions dynamic or context-sensitive. For example, if you wanted to display the current date you would use the `%DATE%` macro. If you needed the name of the currently authenticated user, you would use `%Auth:UserName%`.
 
 ## Predefined macros ##
@@ -20,7 +18,7 @@ All authentication data is available as macros in the `Auth:` namespace. Most co
 
 Macros in the `DB:` namespace are expanded by the current DB adapter. This allows a certain degree of database-independence when writing, for example, a SQL expression for a model field:
 
-```
+```yaml
   Expression: |
     case
       when %DB.CURRENT_DATE% - PARTY.PARTY_DATE < 0 then cast('Future' as varchar(10))
@@ -44,7 +42,7 @@ These are special macros that are only valid inside SQL command texts.
 
 You can add custom macros in your application by creating and registering a macro expander class. A macro expander is a class inherited from EF.Macros.TEFMacroExpander. Use the following (which is a real pre-defined macro expander, probably the simplest one) as an example and code template:
 
-```
+```delphi
 uses
   EF.Macros;
 
