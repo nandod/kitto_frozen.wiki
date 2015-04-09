@@ -1,5 +1,3 @@
-# Kitto at a glance #
-
 ![http://wiki.kitto.googlecode.com/git/Kitto_architecture.png](http://wiki.kitto.googlecode.com/git/Kitto_architecture.png)
 
 Right now, Kitto is only at the beginning of its life, but...
