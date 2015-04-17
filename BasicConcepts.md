@@ -12,7 +12,7 @@ A Kitto application is made up of
 
 Resources are just additional files that your application will need to send to the web browser, such as images and javascript files, while the Delphi project contains any server-side business logic you might need to implement. Most of a Kitto application, however, lies in the metadata files.
 
-## Yaml 101 ##
+## Metadata files ##
 
 All metadata files are in [yaml](http://www.yaml.org) format. Yaml is a human-readable markup language which is easier to read and less noisy and error-prone to write than XML or JSON, meaning that you can just open and edit the files in your preferred text editor. Just remember:
 
