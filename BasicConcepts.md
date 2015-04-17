@@ -144,4 +144,4 @@ LanguageId: it
 Charset: utf-8
 ```
 
-Next step: Understanding [Views](Views).
+Next step: Understanding [Models](Models).
