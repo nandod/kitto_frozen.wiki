@@ -1,6 +1,16 @@
 # Databases #
 
 A single Kitto application can work on multiple databases, of different kinds. The `Databases` node in `Config.yaml` contains one or more subnodes, each containing the connection params to a database. The subnode called `Main` is the one used by default for database access.
+Give a different name to each subnode as in the following example:
+```
+Databases:
+  Main: ADO
+    Connection:
+      .............................
+  OTHER: ADO
+    Connection:
+    ..............................
+```
 
 ## Adapters ##
 
