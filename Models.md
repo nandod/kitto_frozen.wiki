@@ -124,4 +124,4 @@ Fields:
 
 The detail reference is specified through a node with the reference name as the name and the referenced model's name as the value.
 
-Next step: Understanding [Views](Views).
+Next step: Understanding [Views and Controllers](Views).
