@@ -5,12 +5,12 @@
     * [Development: Web Server](KittoConfigurationApache)
     * [Deployment](KittoDeployment)
   * [Basic concepts](BasicConcepts)
-    * Basic Materials
+    Basic Materials
       *  [Config File](ConfigFile)
       *  [Models](Models)
       *  [Views](Views)
       *  [Data Based Views](DataView)
-    * Controllers
+    Controllers
       *  [Panel-Based Controllers](Panel)
       *  [Lists] (List)
       *  [Forms] (Form)
@@ -18,6 +18,13 @@
       *  [Chart Panel] (ChartPanel)
       *  [Tool Controllers] (Tool)
       *  [Login] (Login)
+    Features
+      * [Macros](Macros)
+      * [Localization](Localization)
+      * [Authentication](Config_Auth)
+      * [Access Control](Config_AccessControl)
+      * [Logging](Config_Logging)
+      * [Support Files](SupportFiles)
   * Examples
     * [HelloKitto](HelloKitto)
     * [TasKitto](TasKitto)
