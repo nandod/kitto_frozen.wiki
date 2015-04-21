@@ -7,13 +7,12 @@ This document explains some basic concepts common to all Kitto applications. Sta
 A Kitto application is made up of
 
   * a Delphi project;
-  * a set of metadata files;
-  * a set of resources.
-
-Resources are just additional files that your application will need to send to the web browser, such as images and javascript files, while the Delphi project contains any server-side business logic you might need to implement. Most of a Kitto application, however, lies in the metadata files.
+  * a set of resources;
+  * a set of metadata files.
 
 ## Metadata files ##
 
+Most of a Kitto application lies in the metadata files.
 All metadata files are in [yaml](http://www.yaml.org) format. Yaml is a human-readable markup language which is easier to read and less noisy and error-prone to write than XML or JSON, meaning that you can just open and edit the files in your preferred text editor. Just remember:
 
   * A yaml file is a tree of nodes, each on its own text line with a name followed by a colon followed by a value.
@@ -81,4 +80,6 @@ Now is a good time to mention that Kitto favours convention over configuration (
 This means that in Kitto you generally only specify variations from the common standard way, and that if you use sensible conventions you are going to save time and bloat. In a way, Kitto tries to apply the DRY (Don't Repeat Yourself) principle, by never writing the same information in two places.
 
 
-Next step: Understanding [The Config File](ConfigFile)
+## Resources ##
+
+Resources are just additional files that your application will need to send to the web browser, such as images and javascript files, while the Delphi project contains any server-side business logic you might need to implement. Most of a Kitto application, however, lies in the metadata files.
