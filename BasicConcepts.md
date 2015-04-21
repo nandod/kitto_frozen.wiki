@@ -7,8 +7,8 @@ This document explains some basic concepts common to all Kitto applications. Sta
 A Kitto application is made up of
 
   * a Delphi project;
-  * a set of resources;
-  * a set of metadata files.
+  * a set of metadata files;
+  * a set of resources.
 
 ## Metadata files ##
 
