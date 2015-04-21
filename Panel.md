@@ -38,6 +38,7 @@ ToolViews:
       # In this case, it is going to be application/pdf.
       ContentType:
 ```
+![TasKitto_Tools.png](https://github.com/nandod/kitto/blob/wiki/TasKitto_Tools.png)
 
 The example above will render a button with the text (or tooltip) "Download a file" and the "download" icon (one of Kitto's predefined icons, located under `Home\Resources`) that, when clicked, serves the specified file. By inheriting from the DownloadFile controller you can serve a file or stream built on-demand.
 
