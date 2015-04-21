@@ -5,6 +5,7 @@
     * [Development: Web Server](KittoConfigurationApache)
     * [Deployment](KittoDeployment)
   * [Basic concepts](BasicConcepts)
+    *  [Config File](ConfigFile)
     *  [Models](Models)
     *  [Views](Views)
     *  [Data Based Views](DataView)
