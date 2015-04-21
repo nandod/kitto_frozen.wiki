@@ -33,7 +33,7 @@ The example above renders a button that, when clicked, navigates to a different 
 
   * DownloadFile controller: is a generic tool for server-side download of a single file. The file can be a static file existing on the web server.
 
-  * Other standard controllers include ExportExcelTool, [ChangePassword] (ChangePassword), MergePDFTool, FOPTool, SendEmail, ExportCSVTool, ExportTextTool, ExportXMLTool. The list is growing.
+  * Other standard controllers include ExportExcelTool, ChangePassword, MergePDFTool, FOPTool, SendEmail, ExportCSVTool, ExportTextTool, ExportXMLTool. The list is growing.
 
 
 # Chaining tools #
