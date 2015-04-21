@@ -9,7 +9,7 @@ Data in kitto applications is conveyed through [Models](Models). You might want 
 A data view can currently use two kinds of controllers:
   * [List](List) displays a list of records in a grid that can be paginated, filtered and grouped.
   * [Form](Form) displays a form for viewing or editing a single record, using a customizable field layout.
-  * [Chart](Chart) displays a Chart.
+  * [Chart](Chart) displays a Chart. You may define the kind of chart (Pie Chart, Bar Chart, ..) using the `Type` node. 
 
 Other controllers for data views are being designed and developed.
 
@@ -18,6 +18,18 @@ These controllers share some properties, which are specified under the Controlle
 ## Structure of a data view ##
 
 A data view embeds a `MainTable`, which is a _view table_ object. The main table may have a set of detail tables (also view table objects), each of which may have a set of subdetail tables, and so on, forming a tree of data, depending on the relationships among models. A view table has an underlying `Model`, and represents a set of record fetched according to the model specification. By default, this means all the existing records, but they can be limited in various ways: fixed criteria, access-control filters, user filters, master/detail relationships. A view table has a set of _view fields_, which are view-level equivalents of model fields. You can override just about any model or model field property at the view table or view field level.
+
+'''
+MainTable:
+  Model: Girl
+  Fields:
+    Girl_Id:
+      IsVisible: False
+    Girl_Name:
+    Age:
+    Phone:
+    Hair:
+'''
 
 Among the typical properties of a view table:
 
