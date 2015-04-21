@@ -8,7 +8,7 @@
     *  [Models](Models)
     *  [Views](Views)
     *  [Data Based Views](DataView)
-    *  [Panel Based Controllers](Panel)
+    *  [Panel-Based Controllers](Panel)
   * Examples
     * [HelloKitto](HelloKitto)
     * [TasKitto](TasKitto)
