@@ -12,6 +12,7 @@
     *  [Lists] (List)
     *  [Forms] (Form)
     *  [Grid Panels] (GridPanel)
+    *  [ChartPanel] (ChartPanel)
   * Examples
     * [HelloKitto](HelloKitto)
     * [TasKitto](TasKitto)
