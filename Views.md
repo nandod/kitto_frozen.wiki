@@ -82,7 +82,7 @@ The following are top-level controllers, that is controllers that can rendere au
 | [Viewport](Viewport) | Hosts other views in a region that fills the entire browser surface and resizes with it |
 
 
-#### Other predefined Controller ####:
+#### Other predefined Controller ####
 
 | **Name** | **Description** |
 |:---------|:----------------|
@@ -99,6 +99,8 @@ The following are top-level controllers, that is controllers that can rendere au
 |:---------|:----------------|
 | [List](List) | Renders a list of records. |
 | [Form](Form) | Renders a single record (optionally allowing used editing). |
+
+#### Action Controllers ####
 
 Action controllers are meant to perform operations rather than render something; views using these controllers are usually rendered as buttons or other clickable elements that launch the server-side code embedded inside the controller. Often you create custom controllers to be used this way, but Kitto includes several predefined controllers of this type that you can use or inherit from:
 
