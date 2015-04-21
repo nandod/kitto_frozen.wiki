@@ -144,12 +144,31 @@ Ext:
 LanguageId: it
 Charset: utf-8
 
+Log:
+  # 1 = Minimal, 5 = Debug.
+  Level: 5
+  TextFile:
+    # Set this to false to disable this logger without deleting its configuration.
+    IsEnabled: True
+    FileName: %APP_PATH%log.txt
+  IsEnabled: False
+
 FastCGI:
   TCPPort: 2202
+  SessionTimeout: 720
 
 UserFormats:
   Date: dd/mm/yyyy
   Time: hh:nn
+
+Email:
+  SMTP:
+    Default:
+      HostName: %smtp%
+      UserName: %USERNAME%
+      Password: %TITANIC%
+      Port: 465
+      UseTLS: %USETLS%
 ```
 
 Next step: Understanding [Models](Models).
