@@ -54,7 +54,7 @@ Folder: Tables
 ...
 ```
 
-![https://github.com/nandod/kitto/blob/wiki/TaskittoOperatorRole.png](https://github.com/nandod/kitto/blob/wiki/TaskittoOperatorRole.png)
+![TasKitto_OperatorRole.png](https://github.com/nandod/kitto/blob/wiki/TasKitto_OperatorRole.png)
 
 ---
 
