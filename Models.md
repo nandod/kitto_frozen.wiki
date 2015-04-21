@@ -6,6 +6,9 @@ A model is a yaml file stored under Metadata\Models, and is identified by its na
 
 ```
 ModelName: Party
+DatabaseRouter: Static
+  DatabaseName: Main
+PhysicalName: PARTY
 Fields:
   Party_Id: String(32) not null primary key
     IsVisible: False
@@ -46,13 +49,10 @@ A model can also have subnodes with additional attributes. For example:
   * CaptionField: by default the first visibile field. Set it for model used as reference (such as parameter tables): it is the field that will be used in the reference's dropo down.
   * DefaultSorting: order by clause. It must be always qualified using the standard {Q} qualifier and use fields' physical name
   * DefaultFilter: condition for filter where clause. It must be always qualified using the standard {Q} qualifier and use fields' physical name.
-  * Display label: label displayed in single record controller
-  * Plural Display label: label displayed in multi record controller
-  * DatabaseRouter: A model can be routed to a database different from the default (named Main in the Config.yalm file). For example in case a "Other" database has been defined in Config.yalm:
-```
-DatabaseRouter: Static
-  DatabaseName: Other
-```
+  * DisplayLabel: label displayed in single record controller
+  * PluralDisplayLabel: label displayed in multi record controller
+  * DatabaseRouter: A model can be routed to a database different from the default (named Main in the Config.yalm file). 
+
 A model can also have data validation [`Rules`] that you declare in the model and that are enforced at various times. Kitto includes a lot of predefined rule types you can use, and you can add your own in Delphi or Javascript.
 
 ## Model fields and their properties ##
