@@ -72,14 +72,17 @@ The value of the Controller node specifies its name, while the subnodes configur
 
 Here is a list of currently available controllers. Keep in mind that new controllers are going to be added frequently, and that you can easily create custom controllers and use them to render your views.
 
+#### Top Level Controllers ####
+
+The following are top-level controllers, that is controllers that can rendere autonomously. All other types of controllers need to be (ultimately) nested inside one of these two. You must use one of these to render the Home view.
+
 | **Name** | **Description** |
 |:---------|:----------------|
 | [Window](Window) | Displays a window with a border and specified size that will host other views |
 | [Viewport](Viewport) | Hosts other views in a region that fills the entire browser surface and resizes with it |
 
-The above are top-level controllers, that is controllers that can rendere autonomously. All other types of controllers need to be (ultimately) nested inside one of these two. You must use one of these to render the Home view.
 
-Other predefined controllers:
+#### Other predefined Controller ####:
 
 | **Name** | **Description** |
 |:---------|:----------------|
@@ -89,7 +92,8 @@ Other predefined controllers:
 | ToolBar | Renders a [TreeView](TreeView) as a set of buttons with potentially multi-level menus. |
 | StatusBar | The classic status bar for messages and info. |
 
-Data-bound controllers (all need to render a [DataView](DataView)):
+#### Data-bound controllers ####
+ (all need to render a [DataView](DataView)):
 
 | **Name** | **Description** |
 |:---------|:----------------|
