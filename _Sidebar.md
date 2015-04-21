@@ -7,7 +7,7 @@
   * [Basic concepts](BasicConcepts)
     *  [Models](Models)
     *  [Views](Views)
-    *  [DataViews](DataViews)
+    *  [Data Based Views](DataView)
   * Examples
     * [HelloKitto](HelloKitto)
     * [TasKitto](TasKitto)
