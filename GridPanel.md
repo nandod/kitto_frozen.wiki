@@ -74,7 +74,11 @@ Grouping:
     Template: {[values.rs.length]} Dolls have {text} hair
 ```
 
-In the template, you use `{text}` to insert the group's default text (which may or may not include the field label, depending on `ShowName`, and does contain the field value) and snippets of Javascript code between `{[` and `]}`. In the Javascript code, `values` holds all the group records (accessible through the `values.rs` recordset). Here is a more complex example:
+In the template, you use `{text}` to insert the group's default text (which may or may not include the field label, depending on `ShowName`, and does contain the field value) and snippets of Javascript code between `{[` and `]}`. In the Javascript code, `values` holds all the group records (accessible through the `values.rs` recordset).
+
+![Grouping.png](https://github.com/nandod/kitto/blob/wiki/Grouping.PNG)
+
+Here is a more complex example:
 
 ```
 Template: {text} (Events: {[countValues(values.rs, "REC_TYPE", "E")]} - Records: {[values.rs.length]})
