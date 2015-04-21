@@ -94,7 +94,7 @@ Example of Reference field:
   Hair: Reference(Hair)
     PhysicalName: FK_GIRL_HAIR
     Fields:
-      Hair_Id:
+      HairId:
         PhysicalName: HAIR_ID
 ```
 
