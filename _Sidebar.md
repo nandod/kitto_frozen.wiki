@@ -10,6 +10,7 @@
     *  [Data Based Views](DataView)
     *  [Panel-Based Controllers](Panel)
     *  [Lists] (List)
+    *  [Forms] (Form)
   * Examples
     * [HelloKitto](HelloKitto)
     * [TasKitto](TasKitto)
