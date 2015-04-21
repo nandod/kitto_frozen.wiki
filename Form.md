@@ -150,3 +150,5 @@ FieldSet:
 ```
  
 ![StandAloneForm.png](https://github.com/nandod/kitto/blob/wiki/StandAloneForm.png)
+
+Next step: Understanding [Grid Panels](GridPanel) 
