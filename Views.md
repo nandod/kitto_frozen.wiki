@@ -111,3 +111,6 @@ Action controllers are meant to perform operations rather than render something;
 | DownloadFile| Downloads an already existing file or one prepared on-demand. |
 
 You can see most of these controllers in action in the examples bundled with Kitto.
+
+
+Next step: Understanding [Data Based Views](DataBasedView).
