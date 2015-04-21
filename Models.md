@@ -6,8 +6,6 @@ A model is a yaml file stored under Metadata\Models, and is identified by its na
 
 ```
 ModelName: Party
-DatabaseRouter: Static
-  DatabaseName: Main
 PhysicalName: PARTY
 Fields:
   Party_Id: String(32) not null primary key
@@ -47,11 +45,16 @@ A model can also have subnodes with additional attributes. For example:
   * PhysicalName: Physical name of the underlying database table or view.
   * IsLarge: it's False by default, set it to True in case of model with a large number of records. It will affect the user interface (for example by disallowing unfiltered queries or paginating the result sets).
   * CaptionField: by default the first visibile field. Set it for model used as reference (such as parameter tables): it is the field that will be used in the reference's dropo down.
-  * DefaultSorting: order by clause. It must be always qualified using the standard {Q} qualifier and use fields' physical name
-  * DefaultFilter: condition for filter where clause. It must be always qualified using the standard {Q} qualifier and use fields' physical name.
-  * DisplayLabel: label displayed in single record controller
-  * PluralDisplayLabel: label displayed in multi record controller
-  * DatabaseRouter: A model can be routed to a database different from the default (named Main in the Config.yalm file). 
+  * DefaultSorting: order by clause. It must always be qualified using the standard {Q} qualifier and use fields' physical name
+  * DefaultFilter: condition for filter where clause. It must always be qualified using the standard {Q} qualifier and use fields' physical name.
+  * DisplayLabel: is a user-readable description displayed in the caption of single record controller
+  * PluralDisplayLabel: is a user-readable description displayed in the caprion of multi record controller
+  * DatabaseRouter: By default, a model is linked to the default database (`'Main'`) defined in `Config.yaml`. You can add the property: 
+```
+  DatabaseRouter: Static
+  DatabaseName: Other
+```
+to link it to the `'Other'` database instead. This means that all read and write operations for that model are performed against the `'Other'` database (which must be defined in `Config.yaml` as well).
 
 A model can also have data validation [`Rules`] that you declare in the model and that are enforced at various times. Kitto includes a lot of predefined rule types you can use, and you can add your own in Delphi or Javascript.
 
@@ -70,7 +73,7 @@ A field can also have subnodes with additional attributes. For example:
   * DisplayLabel is a user-readable description for the field. If you use meaningful field names, you are not going to need to specify a display label for all of them, as Kitto will try to build readable labels from the field names. We suggest that you only add display labels after seeing the user interface, or if you have special needs such as localization or to shorten field names.
   * DisplayWidth is a width in characters for the field in the user interface (be it a grid column or an editor in a form). If this property is missing, Kitto tries to determine a default sensible width for each field based on its data type. As with display labels, we suggest you don't add display widths in advance as they might not be needed.
   * IsReadOnly marks the field as not editable in the user interface. Note that some fields are implicitly read-only, such as expression fields.
-  * Expression: use this node to define a field as the result of a SQL expression calculated on the fly. These are fields that do not exist in the underlying database table but are needed in the application. Expressions may contain [macros](Macros), and particularly database-scoped macros (those with a DB. prefix) to help writing database-independent code.
+  * Expression: use this node to define a field as the result of a SQL expression calculated on the fly. These are fields that do not exist in the underlying database table but are needed in the application. Expressions may contain [macros](Macros), and particularly database-scoped macros (those with a DB. prefix) to help writing database-independent code. Fields must always be qualified using the standard {Q} qualifier. 
   * AllowedValues: a set of values to which the input in the field is limited. Each value can have a display label; subnodes are in the format `DisplayLabel: Value`.
   * Images: a set of subnodes in the format `ImageName: RegExp` used to display images together with field values. The first image matching the field value is displayed in a grid column (or no image if the value doesn't match). Each image may have a `DisplayTemplate` subnode that, if present, overrides the field's own `DisplayTemplate`.
   * BlankValue: set this to True to hide the field value when an image is displayed (otherwise both image and value are shown). If no image is displayed, this property is ignored. Please note that the image will always have a tooltip regardless of this property.
@@ -89,8 +92,10 @@ A field of the `Reference` type represents a "has one" relationship, and is loos
 Example of Reference field:
 ```
   Hair: Reference(Hair)
+    PhysicalName: FK_GIRL_HAIR
     Fields:
-      Hair_Id: 
+      Hair_Id:
+        PhysicalName: HAIR_ID
 ```
 
 Fields of this type have a `Fields` subnode containing all fields that make up the key to the other model. These fields only need names, as their data types and other properties are taken from the corresponding fields in the referenced model's primary key.
@@ -118,14 +123,3 @@ Fields:
 ```
 
 The detail reference is specified through a node with the reference name as the name and the referenced model's name as the value.
-
-### Database routing ###
-
-By default, a model is linked to the default database (`'Main'`) defined in `Config.yaml`. You can add the property:
-
-```
-DatabaseRouter: Static
-  DatabaseName: Other
-```
-
-to link it to the `'Other'` database instead. This means that all read and write operations for that model are performed against the `'Other'` database (which must be defined in `Config.yaml` as well).
