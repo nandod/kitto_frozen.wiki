@@ -100,6 +100,7 @@ List of first-level config nodes (click on node names for details):
 | Charset | String | Default charset (normally utf-8) |
 | JavaScriptLibraries | List | Optional libreries to include |
 | UserFormats | Subnode | Default user settings (such es date and time format)
+| Email | Subnode | Default email settings
 
 A Config.yaml example:
 ```
