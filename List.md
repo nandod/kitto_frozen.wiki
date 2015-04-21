@@ -67,6 +67,7 @@ Filters:
         Red: Red
           Expression: HAIR.HAIR_COLOR = 'Red'
 ```
+![Filter_ButtonList.png](https://github.com/nandod/kitto/blob/wiki/Filter_ButtonList.PNG)
 
 Example of `DynaList` filter:
 
@@ -84,6 +85,7 @@ Filters:
       # for the value field selected by the CommandText.
       ExpressionTemplate: DOLL.MOM_ID = '{value}'
 ```
+![Filter_Dynalist.png](https://github.com/nandod/kitto/blob/wiki/Filter_Dynalist.PNG)
 
 Filters are applied to all contained controllers linked to the same ViewTable, meaning that if you have for example a grid and a chart, both are filtered and refreshed when you change filter criteria in the user interface.
 
