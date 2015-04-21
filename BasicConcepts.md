@@ -55,11 +55,11 @@ The multi-lihe values continue until the text is outdented again. You can also u
   * The pipe (`|`) preserves formatting (line breaks and spaces).
   * The `>` symbol does not preserve formatting, putting everything together.
 
-## Macros ##
+### Macros ###
 
 Kitto supports macros, in the form of strings surrounded by %s, just about everywhere, and particularly in yaml values. See [this page](Macros) for a list of available macros and instructions on how to add your own.
 
-## Metadata directory structure ##
+### Metadata directory structure ###
 
 The Metadata directory contains one or more config files (by default, one called Config.yaml) and some subdirectories with more yaml files. Currently you have:
 
@@ -73,7 +73,7 @@ Whenever you change a metadata file while the application is running, the change
 
 You only need to restart the Kitto server when you recompile it, that is if you change any Delphi code inside it.
 
-## Convention Over Configuration ##
+### Convention Over Configuration ###
 
 Now is a good time to mention that Kitto favours convention over configuration (CoC) whenever possible, meaning that each setting can be done at different levels and if you don't specify a value at one level, Kitto tries to synthesize a sensible default by inspecting higher levels. For example, if you don't specify a DisplayLabel for a field in a View, the DisplayLabel for the underlying model field is used, and if the specification is missing there as well, a label is created by beautifying the field name.
 
