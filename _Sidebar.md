@@ -13,7 +13,7 @@
     *  [Forms] (Form)
     *  [Grid Panels] (GridPanel)
     *  [Chart Panel] (ChartPanel)
-    *  [Tool Controls] (Tool)
+    *  [Tool Controllers] (Tool)
   * Examples
     * [HelloKitto](HelloKitto)
     * [TasKitto](TasKitto)
