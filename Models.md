@@ -31,14 +31,28 @@ Fields:
         when %DB.CURRENT_DATE% - PARTY.PARTY_DATE between 8 and 30 then cast('Last Month' as varchar(10))
         else cast('Older' as varchar(10))
       end
+DefaultSorting: {Q}PARTY_NAME
 DetailReferences:
   Invitation: Invitation
 ```
 
 ## Model properties ##
 
-As you can see in the example above, a model is identified by its `ModelName`. In this case, it is simply the name of the underlying database table. You can set the `IsLarge` node to `True` to mark a model with a large number of records, which will affect the user interface (for example by disallowing unfiltered queries or paginating the result sets).
+As you can see in the example above, a model is identified by its `ModelName`. In this case, it is simply the name of the underlying database table, but it can be changed. 
 
+A model can also have subnodes with additional attributes. For example:
+  * PhysicalName: Physical name of the underlying database table or view.
+  * IsLarge: it's False by default, set it to True in case of model with a large number of records. It will affect the user interface (for example by disallowing unfiltered queries or paginating the result sets).
+  * CaptionField: by default the first visibile field. Set it for model used as reference (such as parameter tables): it is the field that will be used in the reference's dropo down.
+  * DefaultSorting: order by clause. It must be always qualified using the standard {Q} qualifier and use fields' physical name
+  * DefaultFilter: condition for filter where clause. It must be always qualified using the standard {Q} qualifier and use fields' physical name.
+  * Display label: label displayed in single record controller
+  * Plural Display label: label displayed in multi record controller
+  * DatabaseRouter: A model can be routed to a database different from the default (named Main in the Config.yalm file). For example in case a "Other" database has been defined in Config.yalm:
+```
+DatabaseRouter: Static
+  DatabaseName: Other
+```
 A model can also have data validation [`Rules`] that you declare in the model and that are enforced at various times. Kitto includes a lot of predefined rule types you can use, and you can add your own in Delphi or Javascript.
 
 ## Model fields and their properties ##
