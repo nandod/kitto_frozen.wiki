@@ -11,6 +11,7 @@
     *  [Panel-Based Controllers](Panel)
     *  [Lists] (List)
     *  [Forms] (Form)
+    *  [Grid Panels] (GridPanel)
   * Examples
     * [HelloKitto](HelloKitto)
     * [TasKitto](TasKitto)
