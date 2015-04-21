@@ -30,6 +30,7 @@ MainTable:
     Phone:
     Hair:
 ```
+in the above example `Girl` is the underlying Model.
 
 Among the typical properties of a view table:
 
