@@ -5,6 +5,9 @@
     * [Development: Web Server](KittoConfigurationApache)
     * [Deployment](KittoDeployment)
   * [Basic concepts](BasicConcepts)
+    *  [Models](Models)
+    *  [Views](Views)
+    *  [DataViews](DataViews)
   * Examples
     * [HelloKitto](HelloKitto)
     * [TasKitto](TasKitto)
