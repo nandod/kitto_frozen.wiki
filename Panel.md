@@ -45,4 +45,4 @@ The example above will render a button with the text (or tooltip) "Download a fi
 See the documentation for [Tool](Tool)s controllers, for more details.
 
 
-Next step: Understanding [List](List) 
+Next step: Understanding [Lists](List) 
