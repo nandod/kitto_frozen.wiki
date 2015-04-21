@@ -92,7 +92,7 @@ List of first-level config nodes (click on node names for details):
 | [Databases](Config_Databases) | Subnode | Database connections |
 | [Auth](Config_Auth) | Subnode | User authentication settings |
 | [AccessControl](Config_AccessControl) | Subnode | Access control (user privileges) settings |
-| [HomeView](Views) | String/Subnode | Specifies the view to display at application startup (or after login if user authentication is enabled) |
+| HomeView | String/Subnode | Specifies the view to display at application startup (or after login if user authentication is enabled) |
 | [Ext](Config_Ext) | Subnode | ExtPascal- and ExtJS-related settings |
 | [Log](Config_Log) | Subnode | Logging-related settings |
 | FastCGI | Subnode | Settings such as the TCP port to use and the session timeout |
