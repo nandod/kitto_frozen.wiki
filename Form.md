@@ -2,24 +2,6 @@
 
 Displays a single record of a data view. It is usually called by a [List](List) controller when the user selects a record to view or edit, or creates a new record, but it can be used in stand-alone manner in special cases, such as insert-only forms, or editing data in single-record tables.
 
-Example of stand-alone form:
-```
-Type: Data
-DisplayLabel: _(New Girl)
-ImageName: Girl_add
-Controller: Form
-  Operation: Add
-
-MainTable:
-  Model: Girl
-  Fields:
-    Girl_Id:
-      IsVisible: False
-    Girl_Name:
-    Age:
-    Phone:
-    Hair:
-```
 
 ## Fields and editors ##
 
@@ -129,3 +111,42 @@ FieldSet:
 Here we have two field sets (rendered as bordered boxes containing the field editors) of one row each.
 
 ![https://github.com/nandod/kitto/blob/wiki/ActivityInput_Form.png](https://github.com/nandod/kitto/blob/wiki/ActivityInput_Form.png)
+
+
+An other example: stand alone form with page break:
+```
+FieldSet:
+  Row:
+    Field: Description
+      CharWidth: 30
+    Field: IdNumber
+      CharWidth: 20
+  Row:
+    Field: LastPromotionDate
+      CharWidth: 15
+    Field: WorkingLocation
+      CharWidth: 20
+  Row:
+    Field: BirthDate
+      CharWidth: 15
+    Field: BirthPlace
+      CharWidth: 35
+  Row:
+    Field: BirthCountry
+      CharWidth: 25
+FieldSet:
+......
+Row:
+  Field: Photo
+Pagebreak: Permanent Address
+FieldSet:
+......
+Pagebreak: Contact Address
+FieldSet:
+......
+Pagebreak: Other Info
+FieldSet:
+.....
+```
+ 
+![StandAloneForm.png](https://github.com/nandod/kitto/blob/wiki/StandAloneForm.png)
