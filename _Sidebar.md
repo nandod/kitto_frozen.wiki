@@ -14,6 +14,7 @@
     *  [Grid Panels] (GridPanel)
     *  [Chart Panel] (ChartPanel)
     *  [Tool Controllers] (Tool)
+    *  [Login] (Login)
   * Examples
     * [HelloKitto](HelloKitto)
     * [TasKitto](TasKitto)
