@@ -95,7 +95,7 @@ List of first-level config nodes (click on node names for details):
 | [HomeView](Views) | String/Subnode | Specifies the view to display at application startup (or after login if user authentication is enabled) |
 | [Ext](Config_Ext) | Subnode | ExtPascal- and ExtJS-related settings |
 | [Log](Config_Log) | Subnode | Logging-related settings |
-| [FastCGI](Config_FastCGI) | Subnode | Settings such as the TCP port to use and the session timeout |
+| FastCGI | String | Settings such as the TCP port to use and the session timeout |
 | LanguageId | String | Default user interface language (such as en) |
 | Charset | String | Default charset (normally utf-8) |
 | JavaScriptLibraries | List | Optional libreries to include |
