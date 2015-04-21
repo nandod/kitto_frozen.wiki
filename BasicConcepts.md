@@ -142,6 +142,9 @@ Ext:
 # Default: en
 LanguageId: it
 Charset: utf-8
+
+FastCGI:
+  TCPPort: 2202
 ```
 
 Next step: Understanding [Models](Models).
