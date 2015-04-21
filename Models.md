@@ -47,8 +47,8 @@ A model can also have subnodes with additional attributes. For example:
   * CaptionField: by default the first visibile field. Set it for model used as reference (such as parameter tables): it is the field that will be used in the reference's dropo down.
   * DefaultSorting: order by clause. It must always be qualified using the standard {Q} qualifier and use fields' physical name
   * DefaultFilter: condition for filter where clause. It must always be qualified using the standard {Q} qualifier and use fields' physical name.
-  * DisplayLabel: is a user-readable description displayed in the caption of single record controller
-  * PluralDisplayLabel: is a user-readable description displayed in the caprion of multi record controller
+  * DisplayLabel: is a user-readable description displayed Used as a label when displaying a single record. If missing, it is synthesized.
+  * PluralDisplayLabel: is a user-readable description displayed as a label when displaying multiple records. If missing, the singular display label is "pluralized".
   * DatabaseRouter: By default, a model is linked to the default database (`'Main'`) defined in `Config.yaml`. You can add the property: 
 ```
   DatabaseRouter: Static
