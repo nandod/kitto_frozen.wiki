@@ -15,7 +15,7 @@
       *  [List] (List)
       *  [Form] (Form)
       *  [GridPanel] (GridPanel)
-      *  [Chart Panel] (ChartPanel)
+      *  [ChartPanel] (ChartPanel)
       *  [Tool Controllers] (Tool)
       *  [Login] (Login)
     * Features
