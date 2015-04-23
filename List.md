@@ -1,4 +1,4 @@
-# List controller #
+# List Controller #
 
 Displays a list of records of a data view, with options for grouping, filtering, viewing, editing and deleting records.
 
