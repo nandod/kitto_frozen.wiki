@@ -15,6 +15,7 @@ _They are probably trying to run as a service, which Kitto does when started und
 ## Models and Data Access ##
 
   * [Can I use more than one database at a time?](MultipleDatabases)
+  * [How to disable editing for a Model](HowToDisableModel)
   * [How to disable editing for single fields](HowToDisableFields)
   * [How to upload files to the database](HowToUploadFilesToTheDatabase)
 
