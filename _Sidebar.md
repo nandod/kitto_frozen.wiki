@@ -14,7 +14,7 @@
       *  [Panel-Based](Panel)
       *  [List] (List)
       *  [Form] (Form)
-      *  [Grid Panels] (GridPanel)
+      *  [GridPanel] (GridPanel)
       *  [Chart Panel] (ChartPanel)
       *  [Tool Controllers] (Tool)
       *  [Login] (Login)
