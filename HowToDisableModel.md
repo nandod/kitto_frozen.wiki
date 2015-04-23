@@ -12,6 +12,8 @@ In case you have different Views using the same Model and you want to allow diff
 
 For example. You can allow just Viewing and Inserting records with the following code:
 ```
+Controller: List
+.....
   GridPanelController:
     AllowViewing: True
     PreventDeleting: True
