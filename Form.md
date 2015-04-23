@@ -1,4 +1,4 @@
-# Form controller #
+# Form Controller #
 
 Displays a single record of a data view. It is usually called by a [List](List) controller when the user selects a record to view or edit, or creates a new record, but it can be used in stand-alone manner in special cases, such as insert-only forms, or editing data in single-record tables.
 
@@ -147,8 +147,5 @@ FieldSet:
 Pagebreak: Other Info
 FieldSet:
 .....
-```
- 
+``` 
 ![StandAloneForm.png](https://github.com/nandod/kitto/blob/wiki/StandAloneForm.png)
-
-Next step: Understanding [Grid Panels](GridPanel) 
