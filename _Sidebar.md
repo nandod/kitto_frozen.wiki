@@ -18,6 +18,7 @@
       *  [ChartPanel] (ChartPanel)
       *  [Tool Controllers] (Tool)
       *  [Login] (Login)
+      * [Logout] (Logout)
     * Features
       * [Macros](Macros)
       * [Localization](Localization)
