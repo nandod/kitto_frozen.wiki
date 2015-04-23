@@ -73,6 +73,14 @@ It is possible to have multi-languages applications. To allow any user to select
 ```
 LanguagePerSession: True
 ```
+and this is the result:
 
+![LoginMultilanguage.png](https://github.com/nandod/kitto/blob/wiki/LoginMultilanguage.png)
+
+The login page language dependes on the default language choosen for the application (`LanguageId node` in Config.yalm file). In this case the node was setted to en:
+
+```
+LanguageId: en
+```
 
 
