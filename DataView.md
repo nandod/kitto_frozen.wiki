@@ -1,4 +1,4 @@
-# Data Based View #
+# Data Based Views #
 
 The DataView (a view with `Type: Data`) is a special kind of view that is data-bound. In a data-driven Kitto application, it's the most common type of view.
 
