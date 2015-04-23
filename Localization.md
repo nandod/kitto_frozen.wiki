@@ -8,7 +8,7 @@ In order to Localize an application you have to localize both Kitto interface an
 ## Kitto Interface Localization ##
 
 folder ...\Kitto\Home\Locale must contain a subfolder for each language. Italian has been already provided.
-copy the folder for you language and edit the file Kitto.po. You can use a tool like [http://poedit.net/] (http://poedit.net/)
+copy the folder for you language and edit the file Kitto.po. You can use a tool like [poedit] (http://poedit.net/)
 
 
 ## Application Interface Localization ##
