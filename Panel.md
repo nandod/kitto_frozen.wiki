@@ -1,4 +1,4 @@
-# Panel-based controllers #
+# Panel-based Controllers #
 
 Many controllers in Kitto are panel-based. These controllers use the ExtJS Panel control as basic rendering solutions. This page is meant to document the features of all panel-based controllers.
 
@@ -43,6 +43,3 @@ ToolViews:
 The example above will render a button with the text (or tooltip) "Download a file" and the "download" icon (one of Kitto's predefined icons, located under `Home\Resources`) that, when clicked, serves the specified file. By inheriting from the DownloadFile controller you can serve a file or stream built on-demand.
 
 See the documentation for [Tool](Tool)s controllers, for more details.
-
-
-Next step: Understanding [Lists](List) 
