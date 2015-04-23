@@ -87,7 +87,7 @@ Field: Address
 
 This example displays the fields in three rows, and sets a custom width for the Address field.
 
-![https://github.com/nandod/kitto/blob/wiki/Parties_Form.png](https://github.com/nandod/kitto/blob/wiki/Parties_Form.png)
+![Parties_Form.png](https://github.com/nandod/kitto/blob/wiki/Parties_Form.png)
 
 Another example:
 
