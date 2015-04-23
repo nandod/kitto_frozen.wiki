@@ -32,12 +32,12 @@ Credentials can vary depending on the authenticator, but usually they are UserNa
 
 The other available means of specifying credentials, needed in special cases, are basically two:
 
-  * In the config file, inside a Auth/Defaults subnode.
+  * In the Config file, inside a Auth/Defaults subnode.
   * In the URL, as standard URL parameters.
 
 Default credentials can be specified also partially, in which case the Login dialog is still displayed with pre-filled fields.
 
-Example:
+Example (Config.yalm file):
 ```
 Auth: DB
   Defaults:
