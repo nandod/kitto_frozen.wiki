@@ -1,4 +1,4 @@
-# DataView #
+# Data Based View #
 
 The DataView (a view with `Type: Data`) is a special kind of view that is data-bound. In a data-driven Kitto application, it's the most common type of view.
 
@@ -42,5 +42,3 @@ Among the typical properties of a view table:
   * `Controller`: Contains all controller-related properties; see the documentation of each controller for details.
 
 Other things you can configure in a view table are grouping and filtering, used by the [List controller](List).
-
-Next step: Understanding [Panel based Controllers](Panel).
