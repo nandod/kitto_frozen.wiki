@@ -12,4 +12,7 @@ Folder: Session
     DisplayLabel: Logout
     ImageName: login
 ```
+
+and this is the result:
+
 ![https://CloseSession.png](https://github.com/nandod/kitto/blob/wiki/CloseSession.png)
