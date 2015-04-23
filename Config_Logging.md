@@ -11,10 +11,10 @@ Log:
   # 1 = Minimal, 5 = Debug.
   Level: 5
   TextFile:
-    # Set this to false to disable this logger without
-    # deleting its configuration.
-  IsEnabled: True
     FileName: %APP_PATH%log.txt
+  # Set this to false to disable this logger without
+  # deleting its configuration.
+  IsEnabled: True
 ```
 
 The code above uses the `TextFile` logger, which you also need to enable  in your application by referencing the unit `EF.Logger.TextFile` (usually in your `UseKitto.pas` file). If you fail to include the relevant unit, your logging configuration will be ineffective.
