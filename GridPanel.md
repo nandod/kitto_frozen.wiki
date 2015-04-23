@@ -96,6 +96,3 @@ Default grouping template:
 
 ```
 {text} ({[values.rs.length]} {[values.rs.length > 1 ? "%ITEMS%" : "%ITEM%"]})
-```
-
-Next Step: [ChartPanel](ChartPanel)
