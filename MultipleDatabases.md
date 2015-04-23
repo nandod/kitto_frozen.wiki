@@ -12,17 +12,22 @@ Databases:
     Connection:
       ........
 ```
-The basic use of feature is explained [here](Models).
 
-## Database routing at the View level ##
-
-Beside linking a model to a particular database, you can do database routing at the DataView level, using exactly the same syntax:
-
+The syntax to do database routing is the following:
 ```
 DatabaseRouter: Static
   DatabaseName: Other
 ```
+you can apply it at model level or at View level.
 
+
+## Database routing at the Model level ##
+
+The basic use at model level is explained [here](Models)):
+
+## Database routing at the View level ##
+
+Beside linking a model to a particular database, you can do database routing at the DataView.
 This is useful in case you have multiple databases with similar structure and want to define a single model with different views each linked to a different database.
 
 ## Other uses of database routing ##
