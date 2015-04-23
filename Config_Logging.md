@@ -13,7 +13,7 @@ Log:
   TextFile:
     # Set this to false to disable this logger without
     # deleting its configuration.
-    IsEnabled: True
+  IsEnabled: True
     FileName: %APP_PATH%log.txt
 ```
 
