@@ -66,7 +66,7 @@ Fields:
         Height: 150
 ```
 
-## The LanguageforSession parameters ##
+## The LanguageforSession parameter ##
 
 It is possible to have multi-languages applications. To allow any user to select his own language at login time, just set the node LanguagePerSession in Config.yalm
 
