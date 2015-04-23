@@ -18,12 +18,12 @@ The syntax to do database routing is the following:
 DatabaseRouter: Static
   DatabaseName: Other
 ```
-you can apply it at model level or at View level.
+you can apply it at Model level or at View level.
 
 
 ## Database routing at the Model level ##
 
-The basic use at model level is explained [here](Models)):
+The basic use at Model level is explained [here](Models)):
 
 ## Database routing at the View level ##
 
