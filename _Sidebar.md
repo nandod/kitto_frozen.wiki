@@ -19,7 +19,7 @@
       *  [Tool Controllers] (Tool)
       *  [Login] (Login)
       *  [Logout] (Logout)
-      *  [ChangePassword] (Change Password)
+      *  [ChangePassword] (ChangePassword)
     * Features
       * [Macros](Macros)
       * [Localization](Localization)
