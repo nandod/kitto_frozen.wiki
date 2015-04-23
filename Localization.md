@@ -16,7 +16,7 @@ copy the folder for you language and edit the file Kitto.po. You can use a tool 
 folder ...\{App}\Home\Locale must contain a subfolder for each language. See the example [HelloKitto] (HelloKitto)  and [Taskitto] (Taskitto).
 
 
-## How to write code for Localization ##
+## How to write code ##
 If you intend to write an application ready for localization you have to invoke the _ function any time you write strings, messages and so on , both in Delphi either in .yalm files.
 The correct syntax is `_(xxx)`
 
