@@ -13,4 +13,4 @@ copy the folder for you language and edit the file Kitto.po
 
 ## Application Interface Localization ##
 
-folder ...\{App}\Home\Locale must contain a subfolder for each language. See the example HelloKitto and Taskitto.
+folder ...\{App}\Home\Locale must contain a subfolder for each language. See the example [HelloKitto] (HelloKitto)  and [Taskitto] (Taskitto).
