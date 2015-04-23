@@ -141,6 +141,4 @@ Example of a complex filter with column layout:
 ```
 ![Filter_ColumnBreak.png](https://github.com/nandod/kitto/blob/wiki/Filter_ColumnBreak.png)
 
-See the documentation for [GridPanel](GridPanel), [ChartPanel](ChartPanel) and other data panels for more details on what you can do inside a !List controller.
-
-Next step: Understanding [Forms](Form) 
+See the documentation for [GridPanel](GridPanel), [ChartPanel](ChartPanel) and other data panels for more details 
