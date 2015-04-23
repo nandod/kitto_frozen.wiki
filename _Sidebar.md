@@ -12,8 +12,8 @@
       *  [Data Based Views](DataView)
     * Controllers
       *  [Panel-Based](Panel)
-      *  [Lists] (List)
-      *  [Forms] (Form)
+      *  [List] (List)
+      *  [Form] (Form)
       *  [Grid Panels] (GridPanel)
       *  [Chart Panel] (ChartPanel)
       *  [Tool Controllers] (Tool)
