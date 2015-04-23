@@ -95,5 +95,3 @@ Email:
       Port: 465
       UseTLS: %USETLS%
 ```
-
-Next step: Understanding [Models](Models).
