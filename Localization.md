@@ -19,7 +19,9 @@ folder ...\{App}\Home\Locale must contain a subfolder for each language. See the
 ## How to write code for localization ##
 If you intend to write an application ready for localization you have to invoke the _ function any time you write strings, messages and so on , both in Delphi either in .yalm files.
 
-For example: here is the Doll Model in  [HelloKitto] (HelloKitto)
+For example: here is the Doll Model in  [HelloKitto] (HelloKitto). Pay attention to DisplaLabel and AllowedValues nodes:
+
+```
 ModelName: Doll
 ImageName: Doll
 Fields:
@@ -61,3 +63,4 @@ Fields:
       Thumbnail:
         Width: 150
         Height: 150
+```
