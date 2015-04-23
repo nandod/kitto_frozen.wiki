@@ -1,4 +1,7 @@
-Introduction
-By default, if you use standard authentication you will get a standard login window when navigating to the application. You can customize the login window by setting some controller properties ore replacing it with a different controller altogether.
+# Logout Controller #
 
-By default, a view named Login is used if present. As an example of a stand-alone login view, here is the entire content of a file named Login.yaml:
+By default closes the session and shows the login form.
+
+For example, you can use the controller in a MainMenu file as following
+
+
