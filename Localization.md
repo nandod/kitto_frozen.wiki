@@ -17,10 +17,11 @@ folder ...\{App}\Home\Locale must contain a subfolder for each language. See the
 
 
 ## How to write code ##
+
 If you intend to write an application ready for localization you have to invoke the _ function any time you write strings, messages and so on , both in Delphi either in .yalm files.
 The correct syntax is `_(xxx)`
 
-
+### file .yalm ###
 
 For example: here is the `Doll Model` in  [HelloKitto] (HelloKitto). Pay attention to `DisplayLabel`, `AllowedValues` and `Hint` nodes:
 
@@ -68,6 +69,18 @@ Fields:
         Height: 150
 ```
 
+### Delphi ###
+
+For a Delhi example refer to `Rules.pas` in  [HelloKitto] (HelloKitto):
+
+```
+procedure TCheckDuplicateInvitations.BeforeAdd(const ARecord: TKRecord);
+begin
+  if ARecord.Store.Count('INVITEE_ID', ARecord.FieldByName('INVITEE_ID').Value) > 1 then
+    RaiseError(_('Cannot invite the same girl twice.'));
+end;
+```
+
 ## The LanguageforSession parameter ##
 
 It is possible to have multi-languages applications. To allow any user to select his own language at login time, just set the node LanguagePerSession in Config.yalm
@@ -84,5 +97,4 @@ The login page language dependes on the default language choosen for the applica
 ```
 LanguageId: en
 ```
-
 
