@@ -1,6 +1,18 @@
 # Database Routing #
 
-Kitto allows you to work with more than one databases at a time through the database routing feature. The basic use of this feature is explained [here](Models).
+Kitto allows you to work with more than one databases at a time through the database routing feature. 
+
+First define in Config.yalm all your databases:
+```
+Databases:
+  Main: ADO
+    Connection:
+      ......
+  Other: ADO
+    Connection:
+      ........
+```
+The basic use of feature is explained [here](Models).
 
 ## Database routing at the View level ##
 
