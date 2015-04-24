@@ -51,3 +51,8 @@ end;
 Rules:
   interventionEdit:
 ``` 
+
+
+#### Details record ####
+
+In case of master/detail form you can enable/disable inserting, editing, deleting even for detail records. 
