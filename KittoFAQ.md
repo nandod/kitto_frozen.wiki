@@ -38,7 +38,7 @@ _They are probably trying to run as a service, which Kitto does when started und
 
 ## Session ##
   * [How to set custom values for the session](CustomUserColumns)
-  * [How to create a log](Log)
+  * [How to create a log file](Log)
 
 ## Miscellaneous features ##
 
