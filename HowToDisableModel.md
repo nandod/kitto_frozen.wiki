@@ -27,6 +27,7 @@ you will obtain the following situation:
 ![ViewingEditing.png](https://github.com/nandod/kitto/blob/wiki/ViewingEditing.png)
 
 
+---
 
 In case you need to prevent editing or deleting for a specific record in accordance with some fields' values you have to:
 - write Delphi code in `Rule.pas`
@@ -56,7 +57,7 @@ end;
 Rules:
   interventionEdit:
 ``` 
-
+---
 
 #### Details record ####
 
