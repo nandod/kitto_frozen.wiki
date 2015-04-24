@@ -47,5 +47,5 @@ end;
 Remember to regist the rule and to create the rule node in the Model:
 ```yaml
 Rules:
-  TRecordEdit:
+  interventionEdit:
 ``` 
