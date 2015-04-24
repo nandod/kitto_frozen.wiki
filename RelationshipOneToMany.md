@@ -49,3 +49,5 @@ MainTable:
         Invitee:
         Accepted:
 ```
+
+![MasterDetailBottom.PNG](https://github.com/nandod/kitto/blob/wiki/MasterDetailBottom.PNG)
