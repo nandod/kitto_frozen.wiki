@@ -8,7 +8,7 @@ Ext:
   Theme: my-theme
 ```
 
-to your [config file](config)
+to your [config file](ConfigFile)
 
 You can also customize individual CSS styles by adding code to your `Home/Resources/js/application.css` file (which is included in every Kitto application by default). For example, if you wanted to have bigger text in buttons, you would do something like this:
 
