@@ -1,4 +1,4 @@
-## How to allow inserting, editing, deleting ##
+## How enable/disable inserting, editing, deleting ##
 
 The following instructions apply to List Controllers.
 
