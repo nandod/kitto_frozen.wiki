@@ -11,3 +11,5 @@ _Currently Kitto supports only Delphi from XE3 to latest version. We have no own
 
 _They are probably trying to run as a service, which Kitto does when started under an administrative account. In such cases, you can force them to run in GUI mode by passing `-a` on the command line (or in Delphi's debugger parameters)._
 
+** [Kitto demos are very desktop-like. How can you make it look and feel more webby?](DesktopLikeLookAndFeel)
+
