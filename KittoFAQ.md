@@ -14,6 +14,7 @@ _They are probably trying to run as a service, which Kitto does when started und
 
 ## Models and Data Access ##
   * [How to define a "Has One" reference between models](RelationshipOneToOne)
+  * [How to define a "Has Many" reference between models](RelationshipOneToMany)
   * [Can I use more than one database at a time?](MultipleDatabases)
   * [How enable/disable inserting, editing, deleting for records](HowToDisableModel)
   * [How to selectively disable editing for single field](HowToDisableFields)
