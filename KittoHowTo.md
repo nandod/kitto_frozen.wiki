@@ -12,7 +12,7 @@ This page links to a growing collection of small articles about Kitto techniques
 
 ## User Interface ##
 
-  * [How to customize view labels and icons](HowToCustomizeLabelsAndIcons)
+  * [How to customize view labels and icons in predefined controllers](HowToCustomizeLabelsAndIcons)
   * [How to customize grid row colors](HowToCustomizeGridRowColors)
   * [How to display blob fields and external files as images](HowToDisplayFieldsAsImages)
   * [Kitto demos are very desktop-like. How can you make it look and feel more webby?](DesktopLikeLookAndFeel)
