@@ -33,6 +33,7 @@
   * [Developer's guide](KittoDevGuide)
   * [Library reference](KittoReference)
   * [Frequently Asked Questions](KittoFAQ)
+  * [Kitto Tiqs&Tips and HowTos[KittoHowTo] 
   * Other information
     * [Licensing](KittoLicensing)
     * [Coding standards](KittoCodingStandards)
