@@ -1,4 +1,4 @@
-### How to color grid rows in the List controller based on custom conditions? ###
+### How to customize grid row colors based on custom condition s###
 
 You can customize the background color of grid rows in the [List](List) controller in several ways, depending on the complexity of your needs.
 
