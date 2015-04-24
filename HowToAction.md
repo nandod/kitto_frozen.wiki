@@ -56,7 +56,7 @@ procedure TCheckPetitioner Controller.ExecuteTool;
 begin
   //check presence of field petitioner 
   if ServerRecord.FieldByName('Petitioner ').AsString = '' then
-    raise Exception.Create('Petitioner not uploaded: it is impossible to go on...');
+    raise Exception.Create('Petitioner not uploaded: it is impossible to send the email');
   inherited;
 end;
 ```
