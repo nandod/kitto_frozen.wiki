@@ -10,6 +10,7 @@ This page links to a growing collection of small articles about Kitto techniques
   * [How enable/disable inserting, editing, deleting for records](HowToDisableModel)
   * [How to selectively disable editing for single field](HowToDisableFields)
   * [How to upload files to the database](HowToUploadFilesToTheDatabase)
+  * [How to autogenerate a view for a model] (HowToAutogenerateView)
 
 
 ## User Interface ##
