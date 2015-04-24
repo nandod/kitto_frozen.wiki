@@ -6,7 +6,7 @@ I have a List controller and I want to set properties on the Form controller tha
 
 By default, the List controller hosts a GridPanel which creates and displays the Form controller at appropriate times. So, your view definition should look like
 
-```
+```yaml
 Type: Data
 Controller: List
   ...add AutoOpen, Filters and so on here...
@@ -20,7 +20,7 @@ The definition above will change the caption of the Form's confirmation button t
 
 Please note that you can also use custom classes instead of the default GridPanel and Form by simply defining them in your code and specifying their names as node values:
 
-```
+```yaml
 Type: Data
 Controller: List
   ...add AutoOpen, Filters and so on here...
