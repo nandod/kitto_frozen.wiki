@@ -25,21 +25,21 @@ you will obtain the following situation:
 
 ![ViewingEditing.png](https://github.com/nandod/kitto/blob/wiki/ViewingEditing.png)
 
-In case you need to prevent editing or deleting for a specific record, in accordance with some fields' values you have to write Delphi code in `Rule.pas`. Inherit the `EditRecord` procedure, check data values and, in case raise an exception as in the following example:
+In case you need to prevent editing or deleting for a specific record, in accordance with some fields' values you have to write Delphi code in `Rule.pas`. Inherit the `EditRecord` procedure, check data values and, in case raise an exception as in the following simple example extracted from a real-world project:
 
 ```
 type
-  TRecordEdit = class(TKRuleImpl)
+  TinterventionEdit= class(TKRuleImpl)
   public
     procedure EditRecord(const ARecord: TKRecord); override;
   end; 
 ....
 implementation
-procedure TRecordEdit.EditRecord(const ARecord: TKRecord);
+procedure TinterventionEdit.EditRecord(const ARecord: TKRecord);
 begin
   inherited;
   if ARecord.FieldByName('STATUS').AsString = 'APPR' then
-    RaiseError(_('Status = 'APPR' - You can't edit record)');
+    RaiseError(You can't modify an already approved intervention');
 end;
 ```  
 
