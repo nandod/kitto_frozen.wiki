@@ -2,6 +2,4 @@
 
 Kitto allows you to work with more than one databases at a time through the database routing feature.
 
-
-
-[here] (MultipleDatabases)
+See [here] (MultipleDatabases) for further informations.
