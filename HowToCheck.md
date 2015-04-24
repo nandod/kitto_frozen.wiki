@@ -22,7 +22,7 @@ end;
 
 ```
 ```yaml
-# model Inviattion.yalm
+# model Invitation.yalm
 ModelName: Invitation
 Fields:
 .....
