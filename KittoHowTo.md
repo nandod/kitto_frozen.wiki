@@ -28,6 +28,11 @@ This page links to a growing collection of small articles about Kitto techniques
 
   * [How to use a Custom user table for Authentication](CustomUserTable)
 
+## Rules examples ##
+
+  * [How to check data before storing](HowToCheck)
+  * [How to calculate a progressive field)
+
 ## Session ##
   * [How to set custom values for the session](CustomUserColumns)
   * [How to create a log file](Log)
