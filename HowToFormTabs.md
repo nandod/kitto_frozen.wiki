@@ -4,7 +4,7 @@ Please refer [here](FormController) for general informations about Form Controll
 
 using the `PageBreak` node you can divide fiels between pages in the same form: it is a very useful feature in case of a model with a large number of fields.
 
-See this example from a real project: stand alone form with page break:
+For example, in the following example from a real project, a model with 50 fields has been divided in 4 different tabs:
 
 ```yaml
 FieldSet:
