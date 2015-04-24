@@ -22,7 +22,7 @@ Just create local files named `.dbhostname.local` and `.dbname.local`, put the h
 
 Another example:
 
-```
+```yaml
 Auth: DB
   Defaults:
     UserName: %FILE(%HOME_PATH%.username.local)%
