@@ -1,6 +1,6 @@
 ### How to autogenerate a view for a model ###
 
-It is not necessary to create a .yalm files for each model.
+It is not necessary to create a .yamlfiles for each model.
 In case the view is used just once (for eample just in the main menu), you can define it in two different ways:
 - In line
 _ Using the view builder
