@@ -9,9 +9,9 @@ If your controller needs to generate and serve a file or stream of data, you can
 
 # Predefined controllers #
 
-  * Logout controller: it is a tool for the logout function (useful when authentication is enabled).
+  * `Logout controller`: it is a tool for the logout function (useful when authentication is enabled).
 
-  * URL and FilteredURL controllers: provide a clickable hyperlink.
+  * `URL and FilteredURL controllers`: provide a clickable hyperlink.
 For example:
 
 ```
@@ -31,9 +31,9 @@ ToolViews:
 
 The example above renders a button that, when clicked, navigates to a different URL based on the user's IP address (a local connection vs a remote one). You can filter on any HTTP header, and use wildcards and regular expressions in pattern, so you can navigate to different URLs based on the user's subnet and so on. If no filters are matched, you navigate to the default URL, if provided.
 
-  * DownloadFile controller: is a generic tool for server-side download of a single file. The file can be a static file existing on the web server.
+  * `DownloadFile controller`: is a generic tool for server-side download of a single file. The file can be a static file existing on the web server.
 
-  * Other standard controllers include ExportExcelTool, ChangePassword, MergePDFTool, FOPTool, SendEmail, ExportCSVTool, ExportTextTool, ExportXMLTool. The list is growing.
+  * `Other standard controllers` include `ExportExcelTool`, `ChangePassword`, `MergePDFTool`, `FOPTool`, `SendEmail`, `ExportCSVTool`, `ExportTextTool`, `ExportXMLTool`. The list is growing.
 
 
 # Chaining tools #
