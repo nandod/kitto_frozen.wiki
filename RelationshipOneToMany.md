@@ -2,7 +2,7 @@
 
 Please refer to [here](Models) for general informatios about models.
 
-If you want to define a "has one" reference between models you have to use a `Reference type`  field.
+If you want to define a "has many" reference between models you have to use a `Reference type`  field.
 
 Example of Reference in [HelloKitto](HelloKitto)
 
