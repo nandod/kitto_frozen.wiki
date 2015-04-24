@@ -5,7 +5,7 @@ There are two data types in Kitto that will allow a user to upload files to the 
 In order to use the `Blob` data type, you need a blob column in the underlying database table. A `FileReference(N)` data type maps onto a string column (usually varchar) of length N, which will store the file name (without a path). Examples:
 
 A blob field.
-```
+```yaml
 Fields:
   ...
   Picture: Blob
@@ -26,7 +26,7 @@ Fields:
 ```
 
 A file reference field.
-```
+```yaml
 Fields:
   ...
   Picture_File: FileReference(150)
@@ -49,7 +49,7 @@ Fields:
 
 In both cases, you can store the uploaded file name in a separate field of the same model, ad needed, by specifying its name in the `FileNameField` attribute:
 
-```
+```yaml
 Fields:
   ...
   Picture_FileName: String(100)
