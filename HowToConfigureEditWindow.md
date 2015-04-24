@@ -1,4 +1,4 @@
-### How To Configure Edit Window ###
+### How To Configure the Edit Window ###
 
 
 By default, the [List controller](List) hosts a `GridPanel` which creates and displays the `FormController` at appropriate times. So, your view definition should look like:
