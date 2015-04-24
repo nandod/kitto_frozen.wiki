@@ -1,17 +1,14 @@
-## Question ##
+### How to style applications through CSS ###
 
-Can I style my applications using CSS?
 
-## Answer ##
-
-Of course you can. The most comprehensive way would be to get a theme for ExtJS. Currently Kitto uses ExtJS 3.4, but will be ported to ExtJS 4.x quite soon. Once a theme is installed in your ExtJS directory, you can have a Kitto application use it by adding
+The most comprehensive way would be to get a theme for ExtJS. Currently Kitto uses ExtJS 3.4, but will be ported to ExtJS 4.x quite soon. Once a theme is installed in your ExtJS directory, you can have a Kitto application use it by adding
 
 ```yaml
 Ext:
   Theme: my-theme
 ```
 
-to your config file.
+to your [config file](config.yalm)
 
 You can also customize individual CSS styles by adding code to your `Home/Resources/js/application.css` file (which is included in every Kitto application by default). For example, if you wanted to have bigger text in buttons, you would do something like this:
 
