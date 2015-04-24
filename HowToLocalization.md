@@ -1,8 +1,9 @@
 ## Question ##
 
-Which is Kitto default language? May I write multi-languages applications? 
+How do I localize the application?
+
 
 ## Answer ##
 
-Kitto default language is english, but you can localize your application in any languages you want.
+Kitto default language is english, but you can localize your application in any languages you want: you can write multi-languages applications.
 See [Localization] (Localization) for further informations
