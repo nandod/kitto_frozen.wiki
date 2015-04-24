@@ -24,6 +24,7 @@ This page links to a growing collection of small articles about Kitto techniques
   * [How to create a form with tabs](HowToFormTabs)
   * [How to show fields from a referenced model] (HowToReferencedFields)
   * [How to open a View or a Form at application start](HowToViewApplicationStart)
+  * [How to add an action button to the toolbar in a View](HowToAction)
 
 ## Authentication and Access Control ##
 
