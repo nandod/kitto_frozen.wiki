@@ -1,4 +1,4 @@
-## File upload ##
+## How To Upload Files To The Database ##
 
 There are two data types in Kitto that will allow a user to upload files to the server. The two data types differ in the storage medium: You use `Blob` if you want to store the data in a blob field of the model's underlying table, and `FileReference` if you want the file to be stored outside the database, in a file system directory of your choice. The GUI that Kitto generates is identical in the two cases, and features a read-only description of the contents plus buttons to upload, download and clear the field.
 
