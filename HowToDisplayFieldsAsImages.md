@@ -1,4 +1,4 @@
-# How to display model fields as images #
+### How to display model fields  and external files as images ###
 
 If you have images stored in either blob fields or external file system directories, you can have Kitto display thumbnails in the form and allow the user to upload and download images. Look [here](HowToUploadFilesToTheDatabase) for details about defining the fields.
 
