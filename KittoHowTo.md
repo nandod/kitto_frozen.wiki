@@ -30,7 +30,7 @@ This page links to a growing collection of small articles about Kitto techniques
 
 ## Rules examples ##
 
-  * [How to check data before storing](HowToCheck)
+  * [How to validate data before storing](HowToCheck)
   * [How to calculate a progressive field](HowToProgressiveField)
 
 ## Session ##
