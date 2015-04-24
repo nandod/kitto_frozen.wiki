@@ -28,7 +28,7 @@ Fields:
         PhysicalName: HAIR_ID
 ...
 ``` 
-Please note that:
+Note that:
 - HairColor is the logical field name
 - the subnode PhysicalName (in this case FK_GIRL_HAIR) is the name of the reference that Kitto will use as Alias to build join in Sql command text.
 - the subnode Fields contains the field HairId that make up the key to the model Hair.
@@ -45,4 +45,7 @@ Here is a more complex example with a multi-field key from a  real-world project
       BirthCountryid:
         PhysicalName: BIRTH_COUNTRYID
 ``` 
+
+### User Interface ###
+
 
