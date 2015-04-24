@@ -1,4 +1,4 @@
-## How enable/disable inserting, editing, deleting ##
+## How enable/disable inserting, editing, deleting for records ##
 
 The following instructions apply to List Controllers.
 
@@ -14,7 +14,6 @@ For example. You can allow just Viewing and Inserting records with the following
 ```
 Type: Data
 Controller: List
-.....
   GridPanelController:
     AllowViewing: True
     PreventDeleting: True
@@ -25,3 +24,21 @@ Controller: List
 you will obtain the following situation:
 
 ![ViewingEditing.png](https://github.com/nandod/kitto/blob/wiki/ViewingEditing.png)
+
+In case you need to prevent editing or deleting for a specific record, in accordance with some fields' values you have to write Delphi code in `Rule.pas`. Inherit the `EditRecord` procedure, check data values and, in case raise an exception as in the following example:
+
+```
+type
+  TRecordEdit = class(TKRuleImpl)
+  public
+    procedure EditRecord(const ARecord: TKRecord); override;
+  end; 
+....
+implementation
+procedure TRecordEdit.EditRecord(const ARecord: TKRecord);
+begin
+  inherited;
+  if ARecord.FieldByName('STATUS').AsString = 'APPR' then
+    RaiseError(_('Status = 'APPR' - You can't edit record)');
+end;
+```  
