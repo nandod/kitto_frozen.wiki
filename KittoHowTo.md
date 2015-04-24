@@ -6,7 +6,6 @@ This page links to a growing collection of small articles about Kitto techniques
   * [How to define a "Has One" reference between models](RelationshipOneToOne)
   * [How to define a "Has Many" reference between models](RelationshipOneToMany)
   * [How to define a calculated field] (HowToCalculatedField)
-  * [How to show fields from a referenced model] (HowToReferencedFields)
   * [How use more than one database at a time](HowMultipleToDatabases)
   * [How enable/disable inserting, editing, deleting for records](HowToDisableModel)
   * [How to selectively disable editing for single field](HowToDisableFields)
@@ -22,6 +21,7 @@ This page links to a growing collection of small articles about Kitto techniques
   * [How to Configure Edit Window](HowToConfigureEditWindow)
   * [How to localize an application](HowToLocalization)
   * [How to create a form with tabs](HowToFormTabs)
+  * [How to show fields from a referenced model] (HowToReferencedFields)
 
 ## Authentication and Access Control ##
 
