@@ -7,7 +7,7 @@ If you are using the DB Authenticator as explained [here](Config_Auth) and [here
 
 Just add the `ReadUserCommandText` property according to the instructions in the link above (which includes a simple example). Here is a less simple one extracted from a real-world project:
 
-```
+```yaml
 Auth: DB
   IsClearPassword: True
   ReadUserCommandText: |
