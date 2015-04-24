@@ -26,9 +26,14 @@ you will obtain the following situation:
 
 ![ViewingEditing.png](https://github.com/nandod/kitto/blob/wiki/ViewingEditing.png)
 
+
+
 In case you need to prevent editing or deleting for a specific record in accordance with some fields' values you have to:
-1. write Delphi code in `Rule.pas`.
-Inherit the `EditRecord` procedure, check data values and, in case raise an exception as in the following simple example extracted from a real-world project:
+- write Delphi code in `Rule.pas`
+- Implement the `Rules` node in the  model
+
+
+**Delphi Code**: Inherit the `EditRecord` procedure, check data values and, in case raise an exception as in the following simple example extracted from a real-world project:
 
 ```yaml
 type
@@ -46,8 +51,8 @@ begin
 end;
 ```  
 
-2. Implement the `Rules` node in the  model:
-```yaml
+**Node Rule**
+```  yaml
 Rules:
   interventionEdit:
 ``` 
