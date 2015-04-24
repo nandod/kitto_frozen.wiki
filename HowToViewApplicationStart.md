@@ -8,7 +8,7 @@ if you want that an application starts with a View or a Form already opened, you
 For example [HelloKitto](HelloKitto) starts with Girls and Dolls views opened:
 
 ```yaml
-# view home.yalm
+# view home.yaml
 
 CenterView:
   Controller: TabPanel
@@ -30,7 +30,7 @@ DefaultFilter: {Q}AD_USER_NAME =  '%Auth:USER_NAME%'
 ```
 
 ```yaml
-# view home.yalm
+# view home.yaml
 
 CenterView:
   Controller: TabPanel
@@ -40,7 +40,7 @@ CenterView:
 ```
 
 ```yaml
-# view EmployeeForm.yalm
+# view EmployeeForm.yaml
 Type: Data
 DisplayLabel: Personal Data
 Controller: Form
