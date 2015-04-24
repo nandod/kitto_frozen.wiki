@@ -2,7 +2,7 @@
 
 There are several ways. A controller defines its default display labels and icon by defining the public methods `GetDefaultDisplayLabel` and `GetDefaultImageName` (see the unit `Kitto.Ext.ChangePassword` for an example). These methods, if existing, are called if no alternative options are used. You can override these by specifying the keys `DisplayLabel` and `ImageName` at the tree view node level:
 
-```
+```yaml
 Folder: User options
   View:
     Controller: ChangePassword
