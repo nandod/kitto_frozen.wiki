@@ -21,7 +21,7 @@ Fields:
 # Girl.yalm
 ModelName: Girl
 Fields:
-  HairColor: Reference(Hair)
+  Hair: Reference(Hair)
     PhysicalName: FK_GIRL_HAIR
     Fields:
       HairId:
@@ -29,14 +29,20 @@ Fields:
 ...
 ``` 
 Note that:
-- HairColor is the logical field name
-- the subnode PhysicalName (in this case FK_GIRL_HAIR) is the name of the reference that Kitto will use as Alias to build join in Sql command text.
+- Hair is the logical field name. 
+- the subnode PhysicalName (in this case FK_GIRL_HAIR) is the name of the constraint that Kitto will use as Alias to build join in Sql command text. 
 - the subnode Fields contains the field HairId that make up the key to the model Hair.
+
 
 The subnode Fields must contain all fields that makes up the key to the other model. These fields only need names, as their data types and other properties are taken from the corresponding fields in the referenced model's primary key. 
 
-This is how the reference fiel is rendered in user interface:
+A reference field is rendered in user interface as a combo box:
 ![RelationshipOneToOne.png](https://github.com/nandod/kitto/blob/wiki/RelationshipOneToOne.png)
+
+in case of reference to a model with the option IsLarge: True setted the combo box will page as following:
+
+
+
 
 Here is a more complex example with a multi-field key from a  real-world project:
 ``` 
