@@ -56,3 +56,4 @@ Rules:
 #### Details record ####
 
 In case of master/detail form you can enable/disable inserting, editing, deleting even for detail records. 
+You have to specify AllowViewing, PreventDeleting, PreventAdding, PreventEditing  subnodes for the detail in DetailTables/Table/Controller node of the view. 
