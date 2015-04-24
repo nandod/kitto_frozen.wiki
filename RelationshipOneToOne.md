@@ -1,4 +1,4 @@
-## How to define a one-to one relationship between models ##
+## How to define a "Has One" reference between models ##
 
 Please refer to [here](Models) for general informatios about models.
 
