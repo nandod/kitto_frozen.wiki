@@ -1,7 +1,8 @@
+## How to define a one-to one relationship between models ##
 
-A model can have two types of relationships with other models:
+Please refer to [here](Models) for general informatios about models.
 
-"Has one" references
+If you want to define a "has one" reference between models
 
 A field of the Reference type represents a "has one" relationship, and is loosely mapped on a database foreign key.
 
