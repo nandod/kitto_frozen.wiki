@@ -1,10 +1,7 @@
-## Question ##
+### How To Configure Edit Window ###
 
-I have a List controller and I want to set properties on the Form controller that is automatically created to edit and view single records. Where do I set these properties?
 
-## Answer ##
-
-By default, the List controller hosts a GridPanel which creates and displays the Form controller at appropriate times. So, your view definition should look like
+By default, the [List controller](List) hosts a `GridPanel` which creates and displays the `FormController` at appropriate times. So, your view definition should look like:
 
 ```yaml
 Type: Data
