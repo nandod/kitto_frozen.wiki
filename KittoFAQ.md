@@ -35,7 +35,10 @@ _They are probably trying to run as a service, which Kitto does when started und
 ## Authentication and Access Control ##
 
   * [How to use a custom table for user names and passwords ](CustomUserTable)
+
+## Session ##
   * [How to set custom values for the session](CustomUserColumns)
+  * [How to create a log](Log)
 
 ## Miscellaneous features ##
 
