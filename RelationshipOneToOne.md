@@ -6,7 +6,7 @@ If you want to define a "has one" reference between models you have to use a `Re
 
 Example of Reference in [HelloKitto](HelloKitto)
 
-``` 
+```yaml
 # Hair.yalm
 ModelName: Hair
 ...
@@ -17,7 +17,7 @@ Fields:
 .....
 ``` 
 
-``` 
+```yaml
 # Girl.yalm
 ModelName: Girl
 Fields:
@@ -41,7 +41,7 @@ A reference field is rendered in user interface as a combo box:
 
 in case of reference to a model with the option ` IsLarge: True`  setted the combo box will page as in the following example from [Taskitto](taskitto):
 
-``` 
+```yaml
 # Employee.yalm
 ModelName: EMPLOYEE
 IsLarge: True
@@ -51,7 +51,7 @@ Fields:
     DefaultValue: %COMPACT_GUID%
 ``` 
 
-``` 
+```yaml
 # Activity.yalm
 ModelName: ACTIVITY
 Fields:
@@ -67,7 +67,7 @@ Fields:
 If you prefer you can ask kitto to open an existing view instead of render a combo.
 Just set `IsLookup: True` in theview:
 
-```
+```yaml
 # view Employees 
 Type: Data
 IsLookup: True
