@@ -16,13 +16,13 @@ This page links to a growing collection of small articles about Kitto techniques
   * [How to customize grid row colors based on custom conditions](HowToCustomizeGridRowColors)
   * [How to display blob fields and external files as images](HowToDisplayFieldsAsImages)
   * [How to style applications through CSS](CanIUseCss)
-  * [How To Configure Edit Window](HowToConfigureEditWindow)
+  * [How to Configure Edit Window](HowToConfigureEditWindow)
   * [How to localize an application](HowToLocalization)
 
 
 ## Authentication and Access Control ##
 
-  * [How to use a custom table for user names and passwords ](CustomUserTable)
+  * [How to use a Custom user table for Authentication](CustomUserTable)
 
 ## Session ##
   * [How to set custom values for the session](CustomUserColumns)
