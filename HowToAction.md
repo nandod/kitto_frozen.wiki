@@ -35,5 +35,43 @@ MainTable:
 
 ---
 
-You can use one of the standard controllers included in Kitto or define a new one by your own. In this case you have to:
-- 
+You can use one of the standard controllers included in Kitto or define a new one by your own. In this case you have to define the new Tool in a Delphi Tool.pas unit of your project.
+You have to inherited from TKExtDataToolController in case you need to pass recordId to the tool, otherwise use TKExtToolController
+
+The following example from a real project implement a tool that raise an exception in case field Petitioner has not been filled. The tool is used in the  BeforeExecute node of a standard tool to prevent sending a mail.
+
+```yaml
+#unit tool.pas
+type
+  TCheckPetitioner Controller = class(TKExtDataToolController)
+  strict private
+  strict protected
+    procedure ExecuteTool; override;
+  public
+  end;
+
+{ TCheckPetitioner Controller }
+
+procedure TCheckPetitioner Controller.ExecuteTool;
+begin
+  //check presence of field petitioner 
+  if ServerRecord.FieldByName('Petitioner ').AsString = '' then
+    raise Exception.Create('Petitioner not uploaded: it is impossible to go on...');
+  inherited;
+end;
+```
+
+```yaml
+  Controller:
+    AutoOpen: True
+    ToolViews:
+      CheckPetitioner :
+        IsVisible: False
+        Controller: CheckPetitioner
+      SendEmail:
+        BeforeExecute:
+          ToolView: CheckPetitioner 
+        Controller: SendEmail
+....
+
+```
