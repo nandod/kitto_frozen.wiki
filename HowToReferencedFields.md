@@ -1,2 +1,31 @@
 ### How to show fields from a referenced model ###
 
+If you want to show in a Grid or in a Form field from a referenced model you have to customize the MainTable/Fields node of the view.
+
+Example from [HelloKitto] (HelloKitto):
+
+```yaml
+# model girl.yalm
+ModelName: Girl
+....
+Fields:
+......
+  Phone: String(16)
+    Rules:
+      SubType: phone_number
+```
+```yaml
+# view dolls.yalm
+Type: Data
+Controller: List
+.....
+MainTable:
+  Model: Doll
+  Fields:
+.....
+    Mom:
+    Mom.Phone: Mom_Phone
+      DisplayLabel: _(Mom's Phone)
+.``
+![ReferencedFieldsGrid.png](https://github.com/nandod/kitto/blob/wiki/ReferencedFieldsGrid.png)
+![ReferencedFieldsForm.png](https://github.com/nandod/kitto/blob/wiki/ReferencedFieldsForm.png)
