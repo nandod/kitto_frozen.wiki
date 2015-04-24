@@ -1,8 +1,11 @@
 ### How to open a View or a Form at application start ###
 
-if you want that at application start a View or a Form appears already opened, you have to customize your homeView
+if you want that an application starts with a View or a Form already opened, you have to customize your homeView
 
-for example [HelloKitto](HelloKitto) starts with Girls and Dolls views opened:
+
+#### View ####
+
+For example [HelloKitto](HelloKitto) starts with Girls and Dolls views opened:
 
 ```yaml
 # view home.yalm
@@ -14,3 +17,47 @@ CenterView:
       View: Girls
       View: Dolls
 ```
+
+
+#### Form ####
+The code is similar to the view case, but you have to guarantee that the form can open: you have to use filters on model in order to obtain just one record .
+
+Example from a real project:
+```yaml
+ModelName: Employee
+....
+DefaultFilter: {Q}AD_USER_NAME =  '%Auth:USER_NAME%'
+```
+
+```yaml
+# view home.yalm
+
+CenterView:
+  Controller: TabPanel
+    Border: True
+    SubViews:
+     View: EmployeeForm
+```
+
+```yaml
+# view EmployeeForm.yalm
+Type: Data
+DisplayLabel: Personal Data
+Controller: Form
+  Operation: Edit
+
+MainTable:
+  Model: Employee
+  Controller:
+    PopupWindow:
+      Width: 800
+      Height: 640
+    Form:
+      Layout: Employee_Form
+```
+
+
+
+
+
+
