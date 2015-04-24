@@ -22,7 +22,7 @@ CenterView:
 #### Form ####
 The code is similar to the view case, but you have to guarantee that the form can open: you have to use filters on model in order to obtain just one record .
 
-Example from a real project:
+Example from a real project using a custom View Form:
 ```yaml
 ModelName: Employee
 ....
