@@ -29,6 +29,7 @@ _They are probably trying to run as a service, which Kitto does when started und
   * [Can I style my applications through CSS?](CanIUseCss)
   * [How do I configure an edit window?](HowToConfigureEditWindow)
   * [How do I localize the application?](HowToLocalization)
+  * [How to create a Master/Detail form](HowToMasterDetail)
 
 ## Authentication and Access Control ##
 
