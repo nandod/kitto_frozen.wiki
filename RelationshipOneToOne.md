@@ -6,7 +6,7 @@ If you want to define a "has one" reference between models you have to use a `Re
 
 Example of Reference in [HelloKitto](HelloKitto)
 
-Model HAIR:
+Model Hair:
 ``` 
 ModelName: Hair
 ...
@@ -16,7 +16,7 @@ Fields:
     DefaultValue: %COMPACT_GUID%
 .....
 ``` 
-Model GIRL:
+Model Girl:
 ``` 
 ModelName: Girl
 Fields:
@@ -29,10 +29,10 @@ Fields:
 ``` 
 Please note that:
 - HairColor is the logical field name
-- the subnode PhysicalName (in this case FK_GIRL_HAIR) is the name of the reference that Kitto will use as ALIAS to build join in Sql command text.
+- the subnode PhysicalName (in this case FK_GIRL_HAIR) is the name of the reference that Kitto will use as Alias to build join in Sql command text.
 - the subnode Fields contains the field HairId that make up the key to the model Hair.
 
-The subnode Fields must contain all fields that make up the key to the other model. These fields only need names, as their data types and other properties are taken from the corresponding fields in the referenced model's primary key. 
+The subnode Fields must contain all fields that makes up the key to the other model. These fields only need names, as their data types and other properties are taken from the corresponding fields in the referenced model's primary key. 
 
 Here is a more complex example with a multi-field key from a  real-world project:
 ``` 
