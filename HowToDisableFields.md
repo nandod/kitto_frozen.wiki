@@ -6,7 +6,7 @@ What if I want to keep a field editable while inserting a new record and read-on
 
 In this case, you use the `CanInsert` and `CanUpdate` boolean properties at the model or view level. In our example we would have:
 
-```
+```yaml
 Fields:
   Id:
     # CanInsert is True by default - unless it's an expression field.
