@@ -76,7 +76,8 @@ Finally, you can use a `PageBreak` node to cause the creation of a new page in t
 
 Here is an example of form layout:
 
-```
+```yaml
+# layout Hellokitto parties_Form.yalm
 Field: Party_Name
 Row:
   Field: Party_Date
@@ -91,7 +92,8 @@ This example displays the fields in three rows, and sets a custom width for the 
 
 Another example:
 
-```
+```yaml
+# Taskitto layout ActivityInput_Form.yalm
 Field: DESCRIPTION
   CharWidth: 70
 FieldSet:
@@ -110,10 +112,10 @@ FieldSet:
 
 Here we have two field sets (rendered as bordered boxes containing the field editors) of one row each.
 
-![https://github.com/nandod/kitto/blob/wiki/ActivityInput_Form.png](https://github.com/nandod/kitto/blob/wiki/ActivityInput_Form.png)
+![ActivityInput_Form.png](https://github.com/nandod/kitto/blob/wiki/ActivityInput_Form.png)
 
 
-An other example: stand alone form with page break:
+An other example from a real projecr: stand alone form with page break:
 ```
 FieldSet:
   Row:
