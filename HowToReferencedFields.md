@@ -26,6 +26,7 @@ MainTable:
     Mom:
     Mom.Phone: Mom_Phone
       DisplayLabel: _(Mom's Phone)
-.``
+```
+
 ![ReferencedFieldsGrid.png](https://github.com/nandod/kitto/blob/wiki/ReferencedFieldsGrid.png)
 ![ReferencedFieldsForm.png](https://github.com/nandod/kitto/blob/wiki/ReferencedFieldsForm.png)
