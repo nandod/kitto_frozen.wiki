@@ -1,6 +1,6 @@
 ## How to define a "Has One" reference between models ##
 
-Please refer to [here](Models) for general informatios about models.
+Please refer to [here](Models) for general informations about models.
 
 If you want to define a "has one" reference between models you have to use a `Reference type`  field.
 
