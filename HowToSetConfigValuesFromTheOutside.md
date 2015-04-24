@@ -8,7 +8,7 @@ You can do that through environment variables, which in Kitto you can embed into
 
 One of the uses of Kitto's `%FILE()%` macro (there can be many others) is to allow you to push personal data outside `Config.yaml` and into local files that are never kept under version control. Example:
 
-```
+```yaml
 Databases:
   Main: DBX
     Connection:
