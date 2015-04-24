@@ -19,7 +19,7 @@ This page links to a growing collection of small articles about Kitto techniques
   * [Can I style my applications through CSS?](CanIUseCss)
   * [How do I configure an edit window?](HowToConfigureEditWindow)
   * [How do I localize the application?](HowToLocalization)
-  * [How to create a Master/Detail form](HowToMasterDetail)
+
 
 ## Authentication and Access Control ##
 
