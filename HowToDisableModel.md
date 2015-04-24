@@ -42,3 +42,9 @@ begin
     RaiseError(_('Status = 'APPR' - You can't edit record)');
 end;
 ```  
+
+Remember to regist the rule and to create the rule node in the Model:
+``` 
+Rules:
+  TRecordEdit:
+``` 
