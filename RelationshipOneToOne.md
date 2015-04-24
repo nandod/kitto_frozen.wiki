@@ -7,7 +7,7 @@ If you want to define a "has one" reference between models you have to use a `Re
 Example of Reference in [HelloKitto](HelloKitto)
 
 ```yaml
-# Hair.yalm
+# model Hair.yalm
 ModelName: Hair
 ...
 Fields:
@@ -18,7 +18,7 @@ Fields:
 ``` 
 
 ```yaml
-# Girl.yalm
+# model Girl.yalm
 ModelName: Girl
 Fields:
   Hair: Reference(Hair)
@@ -42,7 +42,7 @@ A reference field is rendered in user interface as a combo box:
 in case of reference to a model with the option ` IsLarge: True`  setted the combo box will page as in the following example from [Taskitto](taskitto):
 
 ```yaml
-# Employee.yalm
+# model Employee.yalm
 ModelName: EMPLOYEE
 IsLarge: True
 Fields:
@@ -52,7 +52,7 @@ Fields:
 ``` 
 
 ```yaml
-# Activity.yalm
+# model Activity.yalm
 ModelName: ACTIVITY
 Fields:
 ....
@@ -68,8 +68,51 @@ If you prefer you can ask kitto to open an existing view instead of render a com
 Just set `IsLookup: True` in theview:
 
 ```yaml
-# view Employees 
+# view Employees.yalm 
 Type: Data
 IsLookup: True
 ``` 
 ![ReferenceIsLarge.png](https://github.com/nandod/kitto/blob/wiki/ReferenceIsLarge.png)
+
+
+Here is a more complex case with multiple keys from [KEmployee](Kemployee):
+
+```yaml
+# model Job.yalm 
+ModelName: Job
+Fields:
+  JobCode: String(5) not null primary key
+    PhysicalName: JOB_CODE
+  JobGrade: Integer not null primary key
+....
+  JobCountryRef: Reference(Country) not null primary key
+    PhysicalName: JOB_COUNTRY
+    Fields:
+      JobCountry:
+        PhysicalName: JOB_COUNTRY
+``` 
+
+```yaml
+# model Employee.yalm
+ModelName: Employee
+IsLarge: True
+PhysicalName: EMPLOYEE
+Fields:
+  EmpNo: Integer not null primary key
+    PhysicalName: EMP_NO
+....
+  JobRef: Reference(Job) not null
+    Fields:
+      JobCode:
+        PhysicalName: JOB_CODE
+      JobGrade:
+        PhysicalName: JOB_GRADE
+      JobCountry:
+        PhysicalName: JOB_COUNTRY
+``` 
+
+```yaml
+# view Employees.yalm
+Type: Data
+IsLookup: True
+``` 
