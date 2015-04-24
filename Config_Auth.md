@@ -37,7 +37,7 @@ The other available means of specifying credentials, needed in special cases, ar
 
 Default credentials can be specified also partially, in which case the Login dialog is still displayed with pre-filled fields.
 
-Example (Config.yalm file):
+Example (Config.yaml file):
 ```
 Auth: DB
   Defaults:
