@@ -65,7 +65,7 @@ Fields:
 ![ComboIsLarge.png](https://github.com/nandod/kitto/blob/wiki/ComboIsLarge.png)
 
 If you prefer you can ask kitto to open an existing view instead of render a combo.
-Just set `IsLookup: True` nella view:
+Just set `IsLookup: True` in theview:
 
 ```
 # view Employees 
