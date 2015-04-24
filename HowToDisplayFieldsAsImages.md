@@ -4,7 +4,7 @@ If you have images stored in either blob fields or external file system director
 
 Once you have defined your `Blob` or `FileReference` field, just add as `IsPicture` node to trigger The picture-specific display and behaviour:
 
-```
+```yaml
 Fields:
   ...
   Picture: Blob
