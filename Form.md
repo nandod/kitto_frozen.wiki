@@ -77,7 +77,7 @@ Finally, you can use a `PageBreak` node to cause the creation of a new page in t
 Here is an example of form layout:
 
 ```yaml
-# layout Hellokitto parties_Form.yalm
+# layout Hellokitto parties_Form.yaml
 Field: Party_Name
 Row:
   Field: Party_Date
@@ -93,7 +93,7 @@ This example displays the fields in three rows, and sets a custom width for the 
 Another example:
 
 ```yaml
-# Taskitto layout ActivityInput_Form.yalm
+# Taskitto layout ActivityInput_Form.yaml
 Field: DESCRIPTION
   CharWidth: 70
 FieldSet:
