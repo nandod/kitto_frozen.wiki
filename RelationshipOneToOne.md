@@ -6,8 +6,8 @@ If you want to define a "has one" reference between models you have to use a `Re
 
 Example of Reference in [HelloKitto](HelloKitto)
 
-Model Hair:
 ``` 
+# Hair.yalm
 ModelName: Hair
 ...
 Fields:
@@ -16,8 +16,9 @@ Fields:
     DefaultValue: %COMPACT_GUID%
 .....
 ``` 
-Model Girl:
+
 ``` 
+# Girl.yalm
 ModelName: Girl
 Fields:
   HairColor: Reference(Hair)
