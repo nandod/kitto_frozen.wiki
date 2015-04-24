@@ -34,7 +34,7 @@ Please note that:
 
 The subnode Fields must contain all fields that make up the key to the other model. These fields only need names, as their data types and other properties are taken from the corresponding fields in the referenced model's primary key. 
 
-Here is a more complex example with a multi-field key from a real application:
+Here is a more complex example with a multi-field key from a  real-world project:
 ``` 
   BirthCountry: Reference(Country)
     PhysicalName: FK_EMPLOYEE_BIRTH_COUNTRY
