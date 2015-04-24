@@ -39,20 +39,28 @@ The subnode Fields must contain all fields that makes up the key to the other mo
 A reference field is rendered in user interface as a combo box:
 ![RelationshipOneToOne.png](https://github.com/nandod/kitto/blob/wiki/RelationshipOneToOne.png)
 
-in case of reference to a model with the option IsLarge: True setted the combo box will page as following:
+in case of reference to a model with the option IsLarge: True setted the combo box will page as in the following example from [Taskitto](taskitto):
 
-
-
-
-Here is a more complex example with a multi-field key from a  real-world project:
 ``` 
-  BirthCountry: Reference(Country)
-    PhysicalName: FK_EMPLOYEE_BIRTH_COUNTRY
+# Employee.yalm
+ModelName: EMPLOYEE
+IsLarge: True
+Fields:
+  EMPLOYEE_ID: String(32) not null primary key
+    IsVisible: False
+    DefaultValue: %COMPACT_GUID%
+``` 
+
+``` 
+# Activity.yalm
+ModelName: ACTIVITY
+Fields:
+....
+  EMPLOYEE: Reference(EMPLOYEE) not null
     Fields:
-      BirthCountryclass:
-        PhysicalName: BIRTH_COUNTRYCLASS
-      BirthCountryid:
-        PhysicalName: BIRTH_COUNTRYID
+      EMPLOYEE_ID:
+        PhysicalName: EMPLOYEE_ID
+....
 ``` 
-
+![ComboIsLarge.png](https://github.com/nandod/kitto/blob/wiki/ComboIsLarge.png)
 
