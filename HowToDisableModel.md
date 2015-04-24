@@ -11,7 +11,8 @@ if you set `IsReadOnly: True` at model level the standard "insert", "Edit" and "
 In case you have different Views using the same Model and you want to allow different operations, than set the node Controller/GridPanelController in the view:
 
 For example. You can allow just Viewing and Inserting records with the following code:
-```
+
+```yaml
 Type: Data
 Controller: List
   GridPanelController:
@@ -27,7 +28,7 @@ you will obtain the following situation:
 
 In case you need to prevent editing or deleting for a specific record, in accordance with some fields' values you have to write Delphi code in `Rule.pas`. Inherit the `EditRecord` procedure, check data values and, in case raise an exception as in the following simple example extracted from a real-world project:
 
-```
+```yaml
 type
   TinterventionEdit= class(TKRuleImpl)
   public
@@ -44,7 +45,7 @@ end;
 ```  
 
 Remember to regist the rule and to create the rule node in the Model:
-``` 
+```yaml
 Rules:
   TRecordEdit:
 ``` 
