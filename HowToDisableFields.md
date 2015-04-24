@@ -1,4 +1,4 @@
-## How to selectively disable editing for fields ##
+## How to selectively disable editing for a single field ##
 
 Generally, Kitto hides all fields that have `IsVisible: False` (at either the model or view level) and displays all fields that have `IsReadOnly: True` (again, at either the model or view level) as read-only (non editable).
 
