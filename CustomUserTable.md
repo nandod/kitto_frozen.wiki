@@ -1,4 +1,4 @@
-## Custom user table ##
+## Authentication using a Custom user table ##
 
 If you are using the DB Authenticator as explained [here](Config_Auth) and [here](http://www.ethea.it/docs/kitto/en/ref/TKDBAuthenticator.html) you can customize the SQL query used by the authenticator to fetch user data. This is useful in two kinds of (potentially overlapping) scenarios.
 
