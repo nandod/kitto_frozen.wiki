@@ -16,8 +16,8 @@ This page links to a growing collection of small articles about Kitto techniques
   * [How to customize grid row colors based on custom conditions](HowToCustomizeGridRowColors)
   * [How to display blob fields and external files as images](HowToDisplayFieldsAsImages)
   * [How to style applications through CSS](CanIUseCss)
-  * [How do I configure an edit window?](HowToConfigureEditWindow)
-  * [How do I localize the application?](HowToLocalization)
+  * [How To Configure Edit Window](HowToConfigureEditWindow)
+  * [How to localize an application](HowToLocalization)
 
 
 ## Authentication and Access Control ##
