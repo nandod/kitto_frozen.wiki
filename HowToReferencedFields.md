@@ -5,7 +5,7 @@ If you want to show in a Grid or in a Form field from a referenced model you hav
 Example from [HelloKitto] (HelloKitto):
 
 ```yaml
-# model girl.yalm
+# model girl.yaml
 ModelName: Girl
 ....
 Fields:
@@ -15,7 +15,7 @@ Fields:
       SubType: phone_number
 ```
 ```yaml
-# view dolls.yalm
+# view dolls.yaml
 Type: Data
 Controller: List
 .....
