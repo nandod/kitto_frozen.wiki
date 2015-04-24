@@ -10,14 +10,14 @@ If you define an "has many" reference between models you are creating a Master/D
 
 Example from [HelloKitto](HelloKitto):
 
-```
-# Party.yaml
+```yaml
+# model Party.yaml
 ModelName: Party
 ...
 DetailReferences:
   Invitations: Invitation
 
-# Invitation.yaml
+# model Invitation.yaml
 ModelName: Invitation
 Fields:
 ...
