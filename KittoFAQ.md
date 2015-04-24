@@ -13,7 +13,7 @@ _Currently Kitto supports only Delphi from XE3 to latest version. We have no own
 _They are probably trying to run as a service, which Kitto does when started under an administrative account. In such cases, you can force them to run in GUI mode by passing `-a` on the command line (or in Delphi's debugger parameters)._
 
 ## Models and Data Access ##
-  * [How to define a one-to one relationship between models](RelationshipOneToOne)
+  * [How to define a "Has One" reference between models](RelationshipOneToOne)
   * [Can I use more than one database at a time?](MultipleDatabases)
   * [How enable/disable inserting, editing, deleting for records](HowToDisableModel)
   * [How to selectively disable editing for single field](HowToDisableFields)
