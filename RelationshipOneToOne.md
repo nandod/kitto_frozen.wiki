@@ -64,3 +64,12 @@ Fields:
 ``` 
 ![ComboIsLarge.png](https://github.com/nandod/kitto/blob/wiki/ComboIsLarge.png)
 
+If you prefer you can ask kitto to open a view instead of render a combo.
+Just set`IsLookup: True` nella view:
+
+```
+# view Employees 
+Type: Data
+IsLookup: True
+``` 
+![ReferenceIsLarge.png](https://github.com/nandod/kitto/blob/wiki/ReferenceIsLarge.png)
