@@ -3,7 +3,7 @@
 Kitto allows you to work with more than one databases at a time through the database routing feature. 
 
 First define in Config.yalm all your databases:
-```
+```yaml
 Databases:
   Main: ADO
     Connection:
@@ -14,7 +14,8 @@ Databases:
 ```
 
 The syntax to do database routing is the following:
-```
+
+```yaml
 DatabaseRouter: Static
   DatabaseName: Other
 ```
