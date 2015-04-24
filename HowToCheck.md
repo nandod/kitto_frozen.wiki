@@ -1,8 +1,8 @@
 ### How to validate data before storing ###
 
 If you want to operate a validation check before storing data in the database, you have to:
-1. define a rule for the model in Delphi `rule.pas` unit
-2. implement the node `rules:` for the model
+- define a rule for the model in Delphi `rule.pas` unit
+- implement the node `rules:` for the model
 
 example form [HelloKitto](HelloKitto):
 
@@ -22,7 +22,7 @@ end;
 
 ```
 ```yaml
-# model Invitation.yalm
+# model Invitation.yaml
 ModelName: Invitation
 Fields:
 .....
