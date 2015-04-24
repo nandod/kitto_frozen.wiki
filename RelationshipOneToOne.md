@@ -39,7 +39,7 @@ The subnode Fields must contain all fields that makes up the key to the other mo
 A reference field is rendered in user interface as a combo box:
 ![RelationshipOneToOne.png](https://github.com/nandod/kitto/blob/wiki/RelationshipOneToOne.png)
 
-in case of reference to a model with the option IsLarge: True setted the combo box will page as in the following example from [Taskitto](taskitto):
+in case of reference to a model with the option ` IsLarge: True`  setted the combo box will page as in the following example from [Taskitto](taskitto):
 
 ``` 
 # Employee.yalm
