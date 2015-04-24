@@ -18,7 +18,7 @@ This page links to a growing collection of small articles about Kitto techniques
   * [How to style applications through CSS](CanIUseCss)
   * [How to Configure Edit Window](HowToConfigureEditWindow)
   * [How to localize an application](HowToLocalization)
-
+  * [How to create a form with tabs](HowToFormTabs)
 
 ## Authentication and Access Control ##
 
