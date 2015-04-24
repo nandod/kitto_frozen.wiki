@@ -9,7 +9,7 @@ Use the `Expression` node: Expressions may contain macros, and particularly data
 Example from [TasKitto](Taskitto)
 
 ```yaml
-# model Activity.yalm
+# model Activity.yaml
 ModelName: ACTIVITY
 ...
 Fields:
