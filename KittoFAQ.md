@@ -27,9 +27,6 @@ _They are probably trying to run as a service, which Kitto does when started und
   * [Kitto demos are very desktop-like. How can you make it look and feel more webby?](DesktopLikeLookAndFeel)
   * [Can I style my applications through CSS?](CanIUseCss)
   * [How do I configure an edit window?](HowToConfigureEditWindow)
-
-## Localization ##
-
   * [How do I localize the application?](HowToLocalization)
 
 ## Authentication and Access Control ##
