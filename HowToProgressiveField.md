@@ -1,7 +1,7 @@
 ### How to calculate an incremental field ###
 
-If you want to autogenerate an incremental value for a field, you have to:
-1. declare and write a rule for the model in Delphi `rule.pas` unit
+If you want to autogenerate an incremental value for a field, you have to:  
+1. declare and write a rule for the model in Delphi `rule.pas` unit  
 2. define the node `Rules:` for the model
 
 Example from a real project:
