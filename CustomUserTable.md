@@ -5,7 +5,8 @@ If you are using the DB Authenticator as explained [here](Config_Auth) and [here
   1. You have an existing (legacy) database with its user/password table which you want to keep and use in your Kitto application.
   1. You want to select additional user data that you then use in views, etc.
 
-Just add the `ReadUserCommandText` property according to the instructions in the link above (which includes a simple example). Here is a less simple one extracted from a real-world project:
+Just add the `ReadUserCommandText` property according to the instructions in the link above (which includes a simple example).  
+Here is a more complex example extracted from a real-world project:
 
 ```yaml
 Auth: DB
@@ -20,4 +21,4 @@ Auth: DB
     where (WEB_USER_NAME = :P1) and (WEB_ENABLED = 1)
 ```
 
-The additional columns other than the required USER\_NAME, PASSWORD\_HASH and IS\_ACTIVE are custom columns used throughout the applications through macros such as `%Auth:IS_ADMIN_OPERATOR%`.
+The additional columns other than the required USER\_NAME, PASSWORD\_HASH and IS\_ACTIVE are custom columns used throughout the application by means of macros such as `%Auth:IS_ADMIN_OPERATOR%`.
