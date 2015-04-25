@@ -18,7 +18,7 @@ This page links to a growing collection of small articles about Kitto techniques
   * [How to customize view labels and icons in predefined controllers](HowToCustomizeLabelsAndIcons)
   * [How to customize grid row colors based on custom conditions](HowToCustomizeGridRowColors)
   * [How to display blob fields and external files as images](HowToDisplayFieldsAsImages)
-  * [How to style applications through CSS](CanIUseCss)
+  * [How to style applications by menas of CSS](CanIUseCss)
   * [How to configure Edit window](HowToConfigureEditWindow)
   * [How to localize an application](HowToLocalization)
   * [How to create a form with tabs](HowToFormTabs)
