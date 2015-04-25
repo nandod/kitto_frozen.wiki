@@ -2,7 +2,7 @@
 
 If you want to operate a validation check before storing data in the database, you have to:
 - define a rule for the model in Delphi `rule.pas` unit
-- implement the node `rules:` for the model
+- define the node `Rules:` for the model
 
 example form [HelloKitto](HelloKitto):
 
