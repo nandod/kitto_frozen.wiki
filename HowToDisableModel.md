@@ -49,7 +49,7 @@ procedure TinterventionEdit.EditRecord(const ARecord: TKRecord);
 begin
   inherited;
   if ARecord.FieldByName('STATUS').AsString = 'APPR' then
-    RaiseError(You can't modify an already approved intervention');
+    RaiseError('You can''t modify an already approved intervention');
 end;
 ```  
 
