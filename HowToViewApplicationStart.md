@@ -1,6 +1,6 @@
 ### How to open a View or a Form at application start ###
 
-if you want that an application starts with a View or a Form already opened, you have to customize your homeView
+If you want an application to start with a View or a Form already opened, you have to customize your homeView
 
 
 #### View ####
@@ -20,7 +20,7 @@ CenterView:
 
 
 #### Form ####
-The code is similar to the view case, but you have to guarantee that the form can open: you have to use filters on model in order to obtain just one record .
+The code is similar to the view case, but you have to guarantee that the form can open: you have to use filters on model in order to obtain just one record.
 
 Example from a real project using a custom View Form:
 ```yaml
@@ -36,7 +36,7 @@ CenterView:
   Controller: TabPanel
     Border: True
     SubViews:
-     View: EmployeeForm
+      View: EmployeeForm
 ```
 
 ```yaml
