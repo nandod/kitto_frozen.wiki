@@ -43,4 +43,4 @@ This page links to a growing collection of small articles about Kitto techniques
 ## Miscellaneous features ##
 
   * [How to set config and metadata values from external files](HowToSetConfigValuesFromTheOutside)
-  * [Can I open a view in a new tab?](OpenViewInNewTab)
+  * [Can I open a view in a new browser tab?](OpenViewInNewTab)
