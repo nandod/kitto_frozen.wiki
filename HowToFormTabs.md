@@ -1,10 +1,10 @@
 ### How to create a form with tabs ###
 
-Please refer [here](FormController) for general informations about Form Controllers and Layouts.
+Please refer [here](FormController) for general information about Form Controllers and Layouts.
 
-using the `PageBreak` node you can divide fiels between pages in the same form: it is a very useful feature in case of a model with a large number of fields.
+using the `PageBreak` node you can divide fields between pages in the same form: it is a very useful feature in case of models with a large number of fields.
 
-For example, in the following example from a real project, a model with 60 fields has been divided in 4 different tabs. The value of PageBreak node is the caption of the tab: 
+In the following example from a real project, a model with 60 fields has been divided in 4 different tabs. The value assigned to the PageBreak node becomes the caption of the tab: 
 
 ```yaml
 FieldSet:
