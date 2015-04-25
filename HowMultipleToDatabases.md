@@ -1,5 +1,5 @@
-## How to use multiple databases at a time ##
+## How to use more than one database at a time ##
 
-Kitto allows you to work with more than one databases at a time through the database routing feature.
+Kitto allows you to work with more than one database at a time by means of the database routing feature.
 
-See [here] (MultipleDatabases) for further informations.
+See [here] (MultipleDatabases) for further information.
