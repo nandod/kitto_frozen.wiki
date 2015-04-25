@@ -1,6 +1,6 @@
 ### How to show fields from a referenced model ###
 
-If you want to show in a Grid or in a Form field from a referenced model you have to customize the MainTable/Fields node of the view.
+If you want to show in a Grid or in a Form a field from a referenced model, you have to customize the MainTable/Fields node of the view, by using the model.field notation and adding a local name to the field.
 
 Example from [HelloKitto] (HelloKitto):
 
