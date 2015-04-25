@@ -34,7 +34,7 @@ This page links to a growing collection of small articles about Kitto techniques
 ## Rules examples ##
 
   * [How to validate data before storing](HowToCheck)
-  * [How to calculate a progressive field](HowToProgressiveField)
+  * [How to calculate an incremental field](HowToProgressiveField)
 
 ## Session ##
   * [How to set custom values for the session](CustomUserColumns)
