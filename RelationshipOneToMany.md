@@ -1,10 +1,10 @@
-## How to define a "has many" reference between models ##
+## How to define a "Has Many" reference between models ##
 
-Please refer to [here](Models) for general informations about models.
+Please refer to [here](Models) for general information about models.
 
-If you define an "has many" reference between models you are creating a Master/Detail relationship. You have to operate in both master and detail model:
+If you define a "Has Many" reference between models, you are creating a Master/Detail relationship. You have to operate in both master and detail models:
 
-- Master model: define the `DetailReferences` node listing details references
+- Master model: define the `DetailReferences` node listing detail references
 - Detail model: define a reference field that points back to the master model.
 
 
@@ -26,7 +26,7 @@ Fields:
       Party_Id:
 ```
 
-In order to render the master/detail relationships between data you have to define the `MainTable/DetailTables` node in the view as following:
+In order to render the master/detail relationship between data, you have to define the `MainTable/DetailTables` node in the view as following:
 
 ```yaml
 # view parties
