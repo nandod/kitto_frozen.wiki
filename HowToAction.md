@@ -55,7 +55,7 @@ type
 procedure TCheckPetitioner Controller.ExecuteTool;
 begin
   //check presence of field petitioner 
-  if ServerRecord.FieldByName('Petitioner').AsString = '' then
+  if ServerRecord.FieldByName('Petitioner').AsString = '' then 
     raise Exception.Create('Petitioner has no value: it is impossible to send the email');
   inherited;
 end;
