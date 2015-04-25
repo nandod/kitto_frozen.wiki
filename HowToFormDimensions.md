@@ -1,6 +1,6 @@
 ### How to force Form dimensions ###
 
-To specify Width ane Height of a form implement the MainTable/Controller/PopupWindow node in the View as in the following example from  [HelloKitto](HelloKitto):
+To specify Width and Height of a form, define the MainTable/Controller/PopupWindow node in the View as in the following example from [HelloKitto](HelloKitto):
 
 ```yaml
 #view dolls.yaml
