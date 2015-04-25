@@ -1,4 +1,4 @@
-### How to customize grid row colors based on custom condition s###
+### How to customize grid row colors based on custom conditions ###
 
 You can customize the background color of grid rows in the [List](List) controller in several ways, depending on the complexity of your needs.
 
@@ -18,7 +18,7 @@ Controller:
   RowColorField: EMailAddress
 ```
 
-The above settings allow you to color rows based on pattern matching of single field values. If your row-coloring conditions are more complex (such as coloring based on numeric ranges, or multi-field conditions) and you don't mind writing a bit of javascript code, then you can use the `RowClassProvider` property:
+The above settings allow you to colorize rows based on pattern matching of single field values. If your row-coloring conditions are more complex (such as based on numeric ranges, or multi-field conditions) and you don't mind writing a bit of javascript code, then you can use the `RowClassProvider` property:
 
 ```yaml
 Controller:
