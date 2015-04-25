@@ -7,7 +7,7 @@ This page links to a growing collection of small articles about Kitto techniques
   * [How to define a "Has Many" reference between models](RelationshipOneToMany)
   * [How to define a calculated field] (HowToCalculatedField)
   * [How to use more than one database at a time](HowMultipleToDatabases)
-  * [How to enable/disable inserting, editing, deleting for records](HowToDisableModel)
+  * [How to enable/disable inserting, editing, deleting records](HowToDisableModel)
   * [How to selectively disable editing for single field](HowToDisableFields)
   * [How to upload files to the database](HowToUploadFilesToTheDatabase)
   * [How to autogenerate a view for a model] (HowToAutogenerateView)
