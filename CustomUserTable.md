@@ -16,7 +16,7 @@ Auth: DB
       WEB_USER_NAME as USER_NAME, WEB_PASSWORD as PASSWORD_HASH, WEB_ENABLED as IS_ACTIVE,
       LAST_NAME + ' ' + NAME as FULL_NAME, ID as PERSON_ID,
       coalesce((select top 1 1 from ADMIN_OPERATOR 
-                where PERSON.ID = ADMIN_OPERATOR .PERSON_ID), 0) as IS_ADMIN_OPERATOR
+                where PERSON.ID = ADMIN_OPERATOR.PERSON_ID), 0) as IS_ADMIN_OPERATOR
     from PERSON
     where (WEB_USER_NAME = :P1) and (WEB_ENABLED = 1)
 ```
