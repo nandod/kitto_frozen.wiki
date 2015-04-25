@@ -1,4 +1,4 @@
-### Can I open a view in a new tab? ###
+### Can I open a view in a new browser tab? ###
 
 Short answer: No.
 
