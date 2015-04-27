@@ -28,7 +28,6 @@ This page links to a growing collection of small articles about Kitto techniques
   * [How to force Form dimensions](HowToFormDimensions)
   * [How to create search filters] (HowToFilters)
   * [How to share the same layout between views](HowToShareLayouts)
-  * [How to show an image preview](HowToShowImage)
 
 ## Authentication and Access Control ##
 
