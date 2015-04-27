@@ -4,7 +4,7 @@ Models in Kitto represent data. The most common case is a model representing a d
 
 A model is a yaml file stored under Metadata\Models, and is identified by its name. Here is an example:
 
-```
+```yaml
 ModelName: Party
 PhysicalName: PARTY
 Fields:
