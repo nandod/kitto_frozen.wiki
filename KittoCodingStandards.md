@@ -7,7 +7,7 @@ This page lists coding standards to be used for writing Kitto code. This is mean
 Indent is two spaces. No tabs.
 Code lines may be long up to about 80-100 characters. Continuation lines are indented. Do not ever wrap after ":" or ")", and before ";" or "(".
 
-```
+```yaml
     procedure Load(const ADBConnection: TEFDBConnection;
       const ACommandText: string; const AAppend: Boolean = False); overload;
 ```
@@ -16,7 +16,7 @@ Code lines may be long up to about 80-100 characters. Continuation lines are ind
 
 The "begin" and "end" keywords are always on their own line. Same for "else" (exception: "else if").
 
-```
+```yaml
     for I := 1 to Length(Result) do
     begin
       if Result[I] = '.' then
@@ -32,7 +32,7 @@ Assert() calls should be abundant at the beginning of routines to perform basic 
 Assert() calls at the end of a function to check for assigned/valid Result and other postconditions are welcome where applicable (again, after a blank line).
 Use blank lines liberally to separate blocks of code but beware of monster methods.
 
-```
+```yaml
 procedure TKMetadataCatalog.Close;
 var
   I: Integer;
@@ -65,7 +65,7 @@ end;
 
 Use xmldoc comments to document what a piece of code does. Use in-code comments to document unobvious things ONLY, such as why something had to be done in a certain way.
 
-```
+```yaml
     /// <summary>
     ///   Marks the object as disposed and removes it from the index (but
     ///   doesn't free it). The file is then deleted when SaveAll is called.
@@ -78,7 +78,7 @@ Use xmldoc comments to document what a piece of code does. Use in-code comments 
 
 If you find yourself writing a comment describing what the following piece of code does, consider refactoring out the code block in a new method (or local routine) and let the method name be the comment you were about to write.
 
-```
+```yaml
 function TKMetadataCatalog.ObjectByNode(const ANode: TEFNode): TKMetadata;
 begin
   Result := FindObjectByNode(ANode);
@@ -96,7 +96,7 @@ In uses clauses:
   * Always wrap and indent after the "uses" keyword.
   * Order units according to the following scheme whenever possible: first RTL units, then library units, then EF units, then Kitto units, then Kitto.Ext units, each group in its own line.
 
-```
+```yaml
 uses
   Math, FmtBcd, Variants, StrUtils,
   EF.StrUtils, EF.Localization, EF.JSON,
@@ -108,7 +108,7 @@ uses
 All function arguments should be declared "const" when possible (exceptions tolerated for arguments of anonymous methods of TProc<> and TFunc<> type).
 Output arguments are "out" and input/output arguments are "var". No exceptions.
 
-```
+```yaml
 function TEFYAMLParser.ParseLine(const ALine: string; out AName, AValue: string): Boolean;
 var
   LLine: string;
@@ -136,7 +136,7 @@ In class declarations, prefer "strict private" and "strict protected" specifiers
 Define a "public" section with all the public members meant to be used by the class user and put it at the end of the class declaration.
 Plus, (this might seem weird) define an additional "public" section and put it before the other one if you need to add scaffolding or methods not meant for public consumption, such as overrides of AfterConstruction or Destroy.
 
-```
+```yaml
   TKDatabaseRouter = class(TEFComponent)
   strict protected
     function InternalGetDatabaseName(const ACallerContext: TObject;
