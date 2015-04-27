@@ -89,9 +89,9 @@ UserFormats:
 Email:
   SMTP:
     Default:
-      HostName: %smtp%
-      UserName: %USERNAME%
-      Password: %TITANIC%
+      HostName: smtp.gmail.com
+      UserName: username@gmail.com
+      Password: userpassword
       Port: 465
-      UseTLS: %USETLS%
+      UseTLS: True
 ```
