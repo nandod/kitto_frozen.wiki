@@ -11,7 +11,7 @@ This page links to a growing collection of small articles about Kitto techniques
   * [How to selectively disable editing for single field](HowToDisableFields)
   * [How to upload files to the database](HowToUploadFilesToTheDatabase)
   * [How to autogenerate a view for a model] (HowToAutogenerateView)
-  * [How to filter data in a field reference] (HowToFiltrerReference)
+  * [How to filter data in a reference] (HowToFiltrerReference)
 
 
 ## User Interface ##
