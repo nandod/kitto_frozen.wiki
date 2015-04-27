@@ -1,4 +1,4 @@
-### How to create search filter ###
+### How to create search filters ###
 
 Please refer to [here](Views) for general information about views.
 
@@ -18,4 +18,6 @@ Folder: Tables
 ![BuildInFilter.png](https://github.com/nandod/kitto/blob/wiki/BuildInFilter.png)
 
 
-### Filters  ###
+### Filters in List Controller  ###
+
+Please refer to [here](List) for information about Filters and Filter layouts.
