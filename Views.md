@@ -18,7 +18,7 @@ You can also define a view inline, which is convenient for very simple views you
 
 Example:
 
-```
+```yaml
 # Refers to Views\MyHomeView.yaml
 HomeView: MyHomeView
 
@@ -42,7 +42,7 @@ The ViewBuilder is a convenient way to build a simple Data View with search supp
 
 Example:
 
-```
+```yaml
 # Refers to Taskitto example: Views\MainMenu.yaml
 Type: Tree
 Folder: Tables
