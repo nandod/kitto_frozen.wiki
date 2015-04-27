@@ -18,7 +18,7 @@ Standard authenticators:
 
 Other authentication methods will be added. Plus, it's easy to tweak existing authenticators and create inherited modified versions.
 
-By default, the Null authenticator is used, which does not require user authentication.
+By default, the **Null authenticator** is used, which does not require user authentication.
 
 ## The Login dialog ##
 
