@@ -2,7 +2,7 @@
 
 You can have Kitto log information about what happens during the application's execution by enabling logging. Use the `Log` node in the config file to do that. Example:
 
-```
+```yaml
 Log:
   # Create a new log file every time the service starts.
   FileName: %HOME_PATH%Logs\%PROCESS_ID%.log
