@@ -21,6 +21,7 @@ Controllers
   * [Tool controllers](Tool)
   * [ChangePassword](ChangePassword)
   * [Login](Login)
+  * [Logout](Logout)
 
 Features
   * [Macros](Macros)
