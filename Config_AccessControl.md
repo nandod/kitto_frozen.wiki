@@ -94,7 +94,7 @@ In order to enable an access controller you need to:
 Currently Kitto includes only one access controller (besides the default Null access controller), called the [DB Access Controller](http://www.ethea.it/docs/kitto/en/ref/TKDBAccessController.html), defined in unit Kitto.AccessControl.DB, which implements a simplified [RBAC (Role Based Access Control)](http://en.wikipedia.org/wiki/Role-based_access_control) strategy.
 
 Example:
-```
+```yaml
 AccessControl: DB
   ReadRolesCommandText: |
     select ROLE_NAME from MY_USER_ROLES
@@ -136,7 +136,7 @@ When defining your access control strategy, you would normally want to group pri
 All Access controllers (including the Null AC) support logging. When logging to file is enabled, the AC logs for every request received a timestamp, the user, the resource URI, the access mode and the result (1 for access granted, 0 for access denied). This is convenient both to troubleshoot privilege definition issues and to see how resource URIs are built so you can create correct matching patterns.
 
 Example:
-```
+```yaml
 AccessControl: Null
   Log:
     FileName: %HOME_PATH%AC_log.txt
