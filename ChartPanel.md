@@ -8,7 +8,7 @@ The available chart types are: Line, Bar, Column, StackedBar, StackedColumn, Pie
 
 Here is a simple example that showcases a few features:
 
-```
+```yaml
 Controller: ChartPanel
   Chart:
     Type: Line
@@ -45,7 +45,7 @@ The TipRenderer is a bit of Javascript code that you can use to custom-formattin
 
 Here is a slightly more complex example with a legend and multiple series:
 
-```
+```yaml
 Controller: ChartPanel
   Chart:
     Type: Line
@@ -96,7 +96,7 @@ A few highlights in the example above:
 
 Example of a pie chart:
 
-```
+```yaml
 Controller: ChartPanel
   Chart:
     Type: Pie
@@ -122,7 +122,7 @@ In this example, the YearPlusMonth field is a string in the format 'YYYY\_MM', w
 
 Stacked bar or column charts display all series (all stackable ones, to be precise) in the same bar or column. This is useful for comparing performances, for example. Here is how you define a stacked bar chart:
 
-```
+```yaml
 CenterController: ChartPanel
   Chart:
     Type: StackedBar
