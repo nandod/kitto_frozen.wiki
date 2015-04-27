@@ -2,20 +2,22 @@
 
 
 ### filter in dependence of the value of a field of the same model ###
-The following example comes from a real project:
+The feature is implemented by the FilterBy node as in the following example rom a real project (The user first selects the Customer and then the invoice):
 
 ```yaml
-ModelName: Pagamento
+ModelName: Payment
 Fields:
 ....
-  Customer: Reference(Cliente) not null
+  Customer: Reference(Customer) not null
     PhysicalName: FK_PAGAMENTO_CUSTOMER
     Fields:
       Customer_Id:
         PhysicalName: CUSTOMER_ID
-  Fattura: Reference(Fattura) not null
+  Invoice: Reference(Invoice) not null
     Fields:
       Fattura_Id:
-        PhysicalName: FATTURA_ID
+        PhysicalName: INVOICE_ID
     FilterBy:
       Customer: Customer
+```
+
