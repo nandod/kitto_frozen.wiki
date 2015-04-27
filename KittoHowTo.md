@@ -26,6 +26,7 @@ This page links to a growing collection of small articles about Kitto techniques
   * [How to open a View or a Form at application start](HowToViewApplicationStart)
   * [How to add an action button to the toolbar in a View](HowToAction)
   * [How to force Form dimensions](HowToFormDimensions)
+  * [How to create search filter] (HowToFilters)
 
 ## Authentication and Access Control ##
 
