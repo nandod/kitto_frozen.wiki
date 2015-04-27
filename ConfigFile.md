@@ -21,8 +21,8 @@ List of first-level config nodes (click on node names for details):
 | UserFormats | Subnode | Default user settings (such es date and time format)|
 | Email | Subnode | Default email settings
 
-A Config.yaml example:
-```
+A Config.yaml example from  [HelloKitto](HelloKitto):
+```yaml
 AppTitle: My First Kitto Application
 
 Databases:
