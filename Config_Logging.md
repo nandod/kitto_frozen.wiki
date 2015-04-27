@@ -6,7 +6,7 @@ You can enable server side logging in Kitto, which will allow you to see trace d
 
 In order to enable logging to file, you write something like this in your Config.yaml:
 
-```
+```yaml
 Log:
   # 1 = Minimal, 5 = Debug.
   Level: 5
