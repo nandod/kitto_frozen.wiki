@@ -20,4 +20,4 @@ Folder: Tables
 
 ### Filters in List Controller  ###
 
-Please refer to [here](List) for information about Filters and Filter layouts.
+Please refer to [here](List#filters) for information about Filters and Filter layouts.
