@@ -14,7 +14,7 @@ If your controller needs to generate and serve a file or stream of data, you can
   * `URL and FilteredURL controllers`: provide a clickable hyperlink.
 For example:
 
-```
+```yaml
 ToolViews:
   FilteredURL:
     DisplayLabel: Go!
@@ -39,7 +39,8 @@ The example above renders a button that, when clicked, navigates to a different 
 # Chaining tools #
 
 You can use the `BeforeExecute` property to chain tools. Let's say you want to have a button that downloads a pdf file generated on the fly, and another button that instead of downloading it sends it to a customer. Here's what you would do:
-```
+
+```yaml
 ToolViews:
   PrintOrderByFOP:
     DisplayLabel: Print order
