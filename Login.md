@@ -6,7 +6,7 @@ By default, if you use standard authentication you will get a standard login win
 
 By default, a view named `Login` is used if present. As an example of a stand-alone login view, here is the entire content of a file named `Login.yaml`:
 
-```
+```yaml
 Controller: Login
   BorderPanel:
     BodyStyle: background-image: url(%IMAGE(Background)%; font-size:16px;
@@ -36,7 +36,7 @@ As you can see in the example above, the Login controller hosts a [BorderPanel](
 
 Here is an example of a login view defined inline in `Config.yaml`:
 
-```
+```yaml
 Login:
   Controller:
     BorderPanel:
