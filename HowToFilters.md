@@ -1,16 +1,19 @@
 ### How to create search filter ###
 
+Please refer to [here](Views) for general information about views.
 
 #### ViewBuilder ####
-IfThe ViewBuilder is a convenient way to build a simple Data View with search support, without using a Yaml file. It is most useful for management of data like parameters or configuration tables.
+If you use ViewBuilder to create a view, Kitto generates a form with a generic search fild covering all strings.
 
-Example:
-
-# Refers to Taskitto example: Views\MainMenu.yaml
+Example in [Taskitto](Taskitto):
+```yaml
+# View MainMenu.yaml
 Type: Tree
 Folder: Tables
   View: Employees
   View: Build AutoList
     Model: OPERATOR_ROLE
     DisplayLabel: Operator Roles
+```
+![BuildInFilter.png](https://github.com/nandod/kitto/blob/wiki/BuildInFilter.png)
 
