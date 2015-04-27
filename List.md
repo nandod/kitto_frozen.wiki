@@ -6,7 +6,7 @@ The List controller inherits from the [BorderPanel](BorderPanel), and by default
 
 Here is an example that display a grid and a chart inside an [AccordionPanel](AccordionPanel):
 
-```
+```yaml
 Type: Data
 Controller: List
   CenterController: AccordionPanel
@@ -25,7 +25,7 @@ Please note that you **must** set `ShowHeader` to True if you are using an Accor
 
 For a different display, you could replace the AccordionPanel with a TabPanel and have the grid and chart in separate tabs. Or you could leave the grid (as per the default setting) in the center region and add the chart at the right:
 
-```
+```yaml
 Type: Data
 Controller: List
   EastController: ChartPanel
@@ -47,7 +47,7 @@ Filter types are pluggable. Here is a list of current filter types provided with
 
 Example of `ButtonList` filter:
 
-```
+```yaml
 Filters:
   DisplayLabel: Girls Filter
   Connector: and
@@ -72,7 +72,7 @@ Filters:
 
 Example of `DynaList` filter:
 
-```
+```yaml
 Filters:
   DisplayLabel: Choose Mom
   Items:
@@ -96,7 +96,7 @@ Filters layout can be organized in colums. Simply add a ColumnBreak node to forc
 
 Example of a complex filter with column layout:
 
-```
+```yaml
   Filters:
     DisplayLabel: Types
     LabelWidth: 90
