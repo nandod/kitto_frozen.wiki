@@ -7,7 +7,7 @@ In order to enable an authenticator you need to:
   * Specify its name and settings in the config file.
   * Include/use the relevant unit in your project.
 
-Standard authenticators:
+Standard authenticators (`Auth:` parameter values):
 
 | **Name** | **Unit** | **Description** |
 |:---------|:---------|:----------------|
@@ -38,7 +38,7 @@ The other available means of specifying credentials, needed in special cases, ar
 Default credentials can be specified also partially, in which case the Login dialog is still displayed with pre-filled fields.
 
 Example (Config.yaml file):
-```
+```yaml
 Auth: DB
   Defaults:
     UserName: guest
