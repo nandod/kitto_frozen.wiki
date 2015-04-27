@@ -25,7 +25,7 @@ The correct syntax is `_(xxx)`
 
 For example: here is the `Doll Model` in  [HelloKitto] (HelloKitto). Pay attention to `DisplayLabel`, `AllowedValues` and `Hint` nodes:
 
-```
+```yaml
 ModelName: Doll
 ImageName: Doll
 Fields:
@@ -73,7 +73,7 @@ Fields:
 
 For a Delhi example refer to `Rules.pas` in  [HelloKitto] (HelloKitto):
 
-```
+```yaml
 procedure TCheckDuplicateInvitations.BeforeAdd(const ARecord: TKRecord);
 begin
   if ARecord.Store.Count('INVITEE_ID', ARecord.FieldByName('INVITEE_ID').Value) > 1 then
