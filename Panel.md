@@ -15,7 +15,7 @@ Tools are buttons, rendered on the upper tool bar of the view, that launch contr
 
 Example:
 
-```
+```yaml
 ToolViews:
   TestDownload:
     DisplayLabel: Download a file
