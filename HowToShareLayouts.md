@@ -19,7 +19,7 @@ MainTable:
       Layout: YYYY_Grid
 ```
 
-You can also specify a layout for details implementing the MainTable/DetailTables/Table/Controller/Grid/Layout or the MainTable/DetailTables/Table/Controller/Form/layout parameters.
+You can also specify a layout for **details **implementing the MainTable/DetailTables/Table/Controller/Grid/Layout or the MainTable/DetailTables/Table/Controller/Form/layout parameters.
 
 ```yaml
 MainTable:
@@ -28,5 +28,5 @@ MainTable:
     Table:
       Controller:
         Form:
-          Layout: XXXXX_Form
+          Layout: ZZZZ_Form
 ```
