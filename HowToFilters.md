@@ -17,3 +17,5 @@ Folder: Tables
 ```
 ![BuildInFilter.png](https://github.com/nandod/kitto/blob/wiki/BuildInFilter.png)
 
+
+### Filters  ###
