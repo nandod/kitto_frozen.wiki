@@ -14,7 +14,7 @@ You can add fields from referenced models through the dot syntax (`ReferenceName
 
 Example:
 
-```
+```yaml
 <ViewTable>:
   Fields:
     Id:
@@ -31,7 +31,7 @@ Grid layouts are yaml files stored under Metadata\Views\Layouts, and by default 
 
 Here is an example of a grid layout:
 
-```
+```yaml
 Field: DESCRIPTION
 Field: PHASE
 Field: EMPLOYEE
@@ -67,7 +67,7 @@ You enable grouping through properties under the `<ViewTable>/Controller/Groupin
   * ShowName: If True, displays the grouping field's name (in addition to the value) in each group's summary line. Otherwise, only the value is displayed.
   * ShowCount: Displays the count of group records in the summary. The count is rendered through a default template, that you can override through the `Template` subproperty. Here is an example:
 
-```
+```yaml
 Grouping:
   FieldName: Hair
   ShowCount: True
@@ -80,7 +80,7 @@ In the template, you use `{text}` to insert the group's default text (which may 
 
 Here is a more complex example:
 
-```
+```yaml
 Template: {text} (Events: {[countValues(values.rs, "REC_TYPE", "E")]} - Records: {[values.rs.length]})
 ```
 
@@ -94,5 +94,6 @@ You can also use the special macros `%ITEMS%` and `%ITEM%` which expand to the p
 
 Default grouping template:
 
-```
+```yaml
 {text} ({[values.rs.length]} {[values.rs.length > 1 ? "%ITEMS%" : "%ITEM%"]})
+```
