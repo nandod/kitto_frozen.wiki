@@ -19,7 +19,7 @@ These controllers share some properties, which are specified under the Controlle
 
 A data view embeds a `MainTable`, which is a _view table_ object. The main table may have a set of detail tables (also view table objects), each of which may have a set of subdetail tables, and so on, forming a tree of data, depending on the relationships among models. A view table has an underlying `Model`, and represents a set of record fetched according to the model specification. By default, this means all the existing records, but they can be limited in various ways: fixed criteria, access-control filters, user filters, master/detail relationships. A view table has a set of _view fields_, which are view-level equivalents of model fields. You can override just about any model or model field property at the view table or view field level.
 
-```
+```yaml
 MainTable:
   Model: Girl
   Fields:
