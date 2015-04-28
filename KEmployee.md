@@ -2,7 +2,8 @@
 
 ![KEmployee.png](https://github.com/nandod/kitto/blob/wiki/Kemployee.png)
 
-KEmployee is a sample application that manages a database of a few tables modeling a simple ...... Use it together with the other example applications to explore Kitto and its features, or as a starting point for your own applications.
+KEmployee is a sample application that manages a database of a few tables modeling a simple Employee - Customers - Sales application.
+Use it together with the other example applications to explore Kitto and its features, or as a starting point for your own applications.
 
 Copying and renaming the application directory and the project within is the fastest way to create a new application.
 
@@ -12,7 +13,7 @@ The features of Kitto used by KEmployee are:
   * Firebird database (Employee.fdb)
   * access theme
   * reference with multi-fields key
-  * lookup using a view
+  * lookup window using a view
   * file authentication 
 
 
