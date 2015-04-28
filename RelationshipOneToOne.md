@@ -77,7 +77,7 @@ IsLookup: True
 ![ReferenceIsLarge.png](https://github.com/nandod/kitto/blob/wiki/ReferenceIsLarge.png)
 
 
-Here is a more complex case with multiple keys from [KEmployee](Kemployee):
+Here is a more complex case with multiple keys from [KEmployee](KEmployee):
 
 ```yaml
 # model Job.yaml 
