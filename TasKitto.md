@@ -1,6 +1,6 @@
 # TasKitto #
 
-![https://github.com/nandod/kitto/blob/wiki/TasKitto.png](https://github.com/nandod/kitto/blob/wiki/TasKitto.png)
+![TasKitto.png](https://github.com/nandod/kitto/blob/wiki/TasKitto.png)
 
 TasKitto is a sample application that manages a database of a few tables modeling a simple task tracking application. Use it together with the other example applications to explore Kitto and its features, or as a starting point for your own applications.
 
@@ -29,8 +29,21 @@ The features of Kitto used by TasKitto are:
   * Custom form layouts.
   * Lookups on dynamic and fixed lists of values.
   * Master/Detail display and edit forms.
+  * Grid cells coloring
+  * Download Tools:
+    - Excel
+    - Txt
+    - CSV
+  * Reporting Tools:
+    - PDF using Debenu Quick PDF
+    - PDF using FOP
+    - HTML using XSL-transformation
+  * Charts:
+    - Pie Chart
+    - Line Chart
+  * Data update: usage of a Form view)
 
-![https://github.com/nandod/kitto/blob/wiki/TasKitto_2.png](https://github.com/nandod/kitto/blob/wiki/TasKitto_2.png)
+![TasKitto_2.png](https://github.com/nandod/kitto/blob/wiki/TasKitto_2.png)
 
 # Testing #
 
