@@ -21,6 +21,8 @@ The features of KItto used by HelloKitto are:
   * Localization.
   * Models and model relationships (references and details).
   * Tree-based or Toolbar-based menu.
+  * Tree menu with three levels
+  * Tile menu for Smartphone and Tablet
   * Custom logo through the use of an HtmlPanel controller.
   * Tabbed views (TabPanel controller).
   * StatusBar controller.
@@ -29,6 +31,13 @@ The features of KItto used by HelloKitto are:
   * List filtering with multiple user filters.
   * A custom form layout.
   * Master/Detail display and edit forms.
+  * Input writing in grid
+  * Record coloring in grid
+  * Rules to Prevent Adding and Prevent Deleting records 
+  * different kind of form views:
+    new record in a tabpanel from menu
+    new record from popup menu   
+
 
 # Testing #
 
