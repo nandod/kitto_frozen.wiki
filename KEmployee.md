@@ -1,6 +1,6 @@
 # KEmployee#
 
-![KEmployee.png](https://github.com/nandod/kitto/blob/wiki/Kemployee.png)
+![KEmployee.png](https://github.com/nandod/kitto/blob/wiki/Kemployee.PNG)
 
 KEmployee is a sample application that manages a database of a few tables modeling a simple Employee - Customers - Sales application.
 Use it together with the other example applications to explore Kitto and its features, or as a starting point for your own applications.
