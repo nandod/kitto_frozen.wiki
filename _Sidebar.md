@@ -30,6 +30,7 @@
   * Examples
     * [HelloKitto](HelloKitto)
     * [TasKitto](TasKitto)
+    * [KEmployee](KEmployee)
   * [Developer's guide](KittoDevGuide)
   * [Library reference](KittoReference)
   * [Frequently Asked Questions](KittoFAQ)
