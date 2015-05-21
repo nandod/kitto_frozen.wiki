@@ -13,4 +13,8 @@ Please note that the number of inches above is the width of the display, not the
 If a certain home is not found, the next in list is retrieved.
 
 You may change the `HomeView` node in `Config.yaml` to use a custom view for the home page.
+Example:
+HomeTinyView: MyHomeTiny 
+HomeSmallView: MyHomeSmall 
+HomeView: MyHome
 Alternatively, you can customize the Home view by replacing its controller.
