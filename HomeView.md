@@ -1,0 +1,13 @@
+### Home View ###
+
+Kitto selects the name of the default home view based on the client window's physical width. This allows to use a different home/menu for different screeen sizes.
+Default home views are searched in the following order:
+HomeTiny (up to 5")
+HomeSmall (6" to 10")
+Home (all other cases)
+
+Please note that the number of inches above is the width of the display, not the diagonal.
+If a certain home is not found, the next in list is retrieved.
+
+You may change the Config #HomeView# node to use a custom view for the home page.
+Alternatively, you can customize the Home view by replacing its controller.
