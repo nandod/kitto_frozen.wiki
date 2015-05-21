@@ -1,6 +1,9 @@
 ### Home View ###
 
-Kitto selects the name of the default home view based on the client window's physical width. This allows to use a different home/menu for different screeen sizes.
+The Home View is the view that Kitto displays at application startup.
+
+Kitto selects the name of the default home view based on the client window's physical width. This allows to use a different home/menu for different screeen sizes in order to optimize mobile applications.
+
 Default home views are searched in the following order:
 HomeTiny (up to 5")
 HomeSmall (6" to 10")
