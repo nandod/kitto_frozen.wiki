@@ -24,6 +24,6 @@ There are additional steps you can take in deployment, such as enabling HTTP com
 # Application Tools #
 
 In case your application uses one of the following tools you need to install specific software on the server:
-FOPTool: install Apache FOP 1.1
-ADOTool: install ADO provider
-PDFMerge: install Debenu quick PDF
+- FOPTool: install Apache FOP 1.1
+- ADOTool: install ADO provider
+- PDFMerge: install Debenu quick PDF
