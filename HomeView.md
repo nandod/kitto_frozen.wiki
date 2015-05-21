@@ -12,5 +12,5 @@ Home (all other cases)
 Please note that the number of inches above is the width of the display, not the diagonal.
 If a certain home is not found, the next in list is retrieved.
 
-You may change the Config #HomeView# node to use a custom view for the home page.
+You may change the `HomeView` node in `Config.yaml` to use a custom view for the home page.
 Alternatively, you can customize the Home view by replacing its controller.
