@@ -20,3 +20,10 @@ Then you need to configure the Apache web server following the steps detailed [h
 # Additional steps #
 
 There are additional steps you can take in deployment, such as enabling HTTP compression or SSL cryptography in the web server. As Kitto uses [http://code.google.com/p/extpascal/](ExtPascal) for its FastCGI implementation, you can refer to [ExtPascal's documentation for advanced configuration topics](http://extpascal.googlecode.com/files/ExtPascal-Advanced-Configuration-eng-v6.pdf), keeping in mind Kitto's special aspects.
+
+# Application Tools #
+
+In case your application uses one of the following tools you need to install specific software on the server:
+FOPTool: install Apache FOP 1.1
+ADOTool: install ADO provider
+PDFMerge: install Debenu quick PDF
