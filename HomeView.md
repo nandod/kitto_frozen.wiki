@@ -12,7 +12,7 @@ Default home views are searched in the following order:
 Please note that the number of inches above is the width of the display, not the diagonal.
 If a certain home is not found, the next in list is retrieved.
 
-You may change the `HomeView` node in `Config.yaml` to use a custom view for the home page.
+If you prefer to use different names, just create the yaml files and change the `Config.yaml` file to use custom views for the home page.
 Example:
 ```yaml
 HomeTinyView: MyHomeTiny 
