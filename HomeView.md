@@ -19,4 +19,4 @@ HomeTinyView: MyHomeTiny
 HomeSmallView: MyHomeSmall 
 HomeView: MyHome
 ```
-Alternatively, you can customize the Home view by replacing its controller.
+
