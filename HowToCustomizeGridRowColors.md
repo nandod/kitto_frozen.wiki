@@ -1,7 +1,25 @@
-### How to customize grid row colors based on custom conditions ###
+### How to customize grid colors ###
 
-You can customize the background color of grid rows in the [List](List) controller in several ways, depending on the complexity of your needs.
+You can customize the background color of grid rows or columns in the [List](List) controller in several ways, depending on the complexity of your needs.
 
+#### Fixed color in a column ####
+ The following example define yellow as background color for email addresses column:
+
+```yaml
+EMailAddress:
+  Color: yellow
+```
+
+A more flexible way is using the CSS node:
+```yaml
+EMailAddress:
+  CSS: background-color: yellow;
+```
+
+in this case the result of the two pieces of code is the same, but in the CSS node you have the possibility to complity customize the grid (for example you can choose a color for text)
+
+
+#### Colors based on custom conditions ####
 The easiest way is to define a `Colors` subnode at the model field or view field level (view field level, as usual, has precedence). The following example defines yellow as a color for rows in which the EMailAddress field matches the given regular expression, and red for all other rows.
 
 ```yaml
