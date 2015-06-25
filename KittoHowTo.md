@@ -40,6 +40,7 @@ This page links to a growing collection of small articles about Kitto techniques
 
   * [How to validate data before storing](HowToCheck)
   * [How to calculate an incremental field](HowToProgressiveField)
+  * [How to calculate a readonly stored field](HowToReadonlyStoredField)
 
 ## Session ##
   * [How to set custom values for the session](CustomUserColumns)
