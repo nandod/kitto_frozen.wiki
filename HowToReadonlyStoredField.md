@@ -77,7 +77,8 @@ unit Rules;
 type
   TEmployeeCalcDescription = class(TKRuleImpl)
   public
-    procedure AfterFieldChange(const AField: TKField; const AOldValue, ANewValue: Variant); override;
+    procedure AfterFieldChange(const AField: TKField; 
+              const AOldValue, ANewValue: Variant); override;
   end;
 
 .....
@@ -85,7 +86,8 @@ type
 implementation
 ......
 
-procedure TEmployeeCalcDescription.AfterFieldChange(const AField: TKField; const AOldValue, ANewValue: Variant);
+procedure TEmployeeCalcDescription.AfterFieldChange(
+     const AField: TKField; const AOldValue, ANewValue: Variant);
 begin
   inherited;
   AField.ParentRecord.FieldByName('Description').Value := 
