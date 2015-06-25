@@ -12,7 +12,7 @@ For example, suppose that in your config.yaml file the login `ReadUserCommandTex
       A.ID AS USER_NAME, a.PASSWD AS PASSWORD_HASH, 
       a.SYSYEM as SYSTEM, E.ID AS EMPLOYEEID, E.DX AS EMPLOYEEDX
       from APPUSER A 
-      LEFT OUTER JOIN employee E ON E.APPUSERCLASS = 'TISUser' AND E.APPUSERID = A.ID
+      LEFT JOIN employee E ON E.APPUSERCLASS = 'TISUser' AND E.APPUSERID = A.ID
 ```
 
 Suppose in a model or view you want to show only records of current user.
