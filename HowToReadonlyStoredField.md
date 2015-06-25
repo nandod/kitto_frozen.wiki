@@ -1,16 +1,93 @@
-### How to filter data in a view according to connected user###
+### How to calculate a readonly stored field ###
+
+suppose you have a model Employee with field Name, Surname, Description. The user insert Name and Surname and the program must fill Description with Name + Surname.
+
+You have to define a rule.
+
+## First case: you want to calculate the field value before storing ##
+In this case you have to define a model rule in your Kitto project that fires before store.
+
+Example:
+Code in Employee.yaml
+```yaml
+ModelName: Employee
+.......
+Rules:
+  EmployeeCalcDescription:
+```
+
+Code in Rules.pas
+```yaml
+unit Rules;
+.....
+type
+  TEmployeeCalcDescription = class(TKRuleImpl)
+  public
+    procedure BeforeAddorUpdate(const ARecord: TKRecord); override;
+  end;
+.....
+
+implementation
+......
+
+procedure TEmployeeCalcDescription.BeforeAdd(const ARecord: TKRecord);
+begin
+  inherited;
+  ARecord.FieldByName('Description').Value := 
+               ARecord.FieldByName('Surname').AsString + ' ' + ARecord.FieldByName('Name').AsString);
+end;
+
+```
 
 
-The feature is implemented by the `DefaultFilter` node at model or view level.
+## Second case: you want to show the calculated field on the screen ##
+In this case you have to write a field rule in your Kitto project that fires at change of Name or Surname.
 
-For example, suppose that in your config.yaml file the login `ReadUserCommandText` is implemented as in the following:
+Example:
+Code in Employee.yaml
+```yaml
+ModelName: Employee
+PhysicalName: EMPLOYEE
+Fields:
+.....
+  Description: String(200) not null
+    PhysicalName: DX
+    IsReadOnly: True
+    DisplayWidth: 39
+  Surname: String(50) not null
+    PhysicalName: SURNAME
+    IsVisible: False
+    IsReadOnly: True
+    Rules:
+      EmployeeCalcDescription:
+  Name: String(50) not null
+    PhysicalName: NAME
+    IsVisible: False
+    IsReadOnly: True
+    Rules:
+      EmployeeCalcDescription:
+```
+
+Code in Rules.pas
 
 ```yaml
+unit Rules;
 .....
-  ReadUserCommandText: |
-    select
-      A.ID AS USER_NAME, a.PASSWD AS PASSWORD_HASH, 
-      a.SYSYEM as SYSTEM, E.ID AS EMPLOYEEID, E.DX AS EMPLOYEEDX
-      from APPUSER A 
-      LEFT JOIN employee E ON E.APPUSERCLASS = 'TISUser' AND E.APPUSERID = A.ID
+type
+  TEmployeeCalcDescription = class(TKRuleImpl)
+  public
+    procedure AfterFieldChange(const AField: TKField; const AOldValue, ANewValue: Variant); override;
+  end;
+
+.....
+
+implementation
+......
+
+procedure TEmployeeCalcDescription.AfterFieldChange(const AField: TKField; const AOldValue, ANewValue: Variant);
+begin
+  inherited;
+  AField.ParentRecord.FieldByName('Description').Value := 
+    AField.ParentRecord.FieldByName('Surname').AsString + ' ' + AField.ParentRecord.FieldByName('Name').AsString);
+end;
 ```
