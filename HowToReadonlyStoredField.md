@@ -4,8 +4,8 @@ suppose you have a model Employee with field Name, Surname, Description. The use
 
 You have to define a rule.
 
-#### First case: you want to calculate the field value before storing ####
-In this case you have to define a model rule in your Kitto project that fires before store.
+#### Case you want to calculate the field value before storing ####
+You have to define a model rule in your Kitto project that fires before store.
 
 Example:
 Code in Employee.yaml
@@ -41,8 +41,8 @@ end;
 ```
 
 
-#### Second case: you want to show the value of the calculated field at screen ####
-In this case you have to write a field rule in your Kitto project that fires at change of Name or Surname.
+#### Case: you want to show the value of the calculated field at screen ####
+You have to write a field rule in your Kitto project that fires at change of Name or Surname.
 
 Example:
 Code in Employee.yaml
@@ -89,6 +89,7 @@ procedure TEmployeeCalcDescription.AfterFieldChange(const AField: TKField; const
 begin
   inherited;
   AField.ParentRecord.FieldByName('Description').Value := 
-    AField.ParentRecord.FieldByName('Surname').AsString + ' ' + AField.ParentRecord.FieldByName('Name').AsString);
+    AField.ParentRecord.FieldByName('Surname').AsString + ' ' + 
+    AField.ParentRecord.FieldByName('Name').AsString);
 end;
 ```
