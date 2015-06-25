@@ -29,7 +29,7 @@ MainTable:
 
 where `%Auth:USER_NAME%` is a macro expanded by Kitto
 
-a more complex example: you want to show all records in case current user is a system user: 
+a more complex example: you want to show all records in case current user is a system user. Just use the `%Auth:SYSTEM%` macro as in the following: 
 
 ```yaml
 .....
