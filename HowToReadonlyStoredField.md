@@ -4,7 +4,7 @@ suppose you have a model Employee with field Name, Surname, Description. The use
 
 You have to define a rule.
 
-## First case: you want to calculate the field value before storing ##
+#### First case: you want to calculate the field value before storing ####
 In this case you have to define a model rule in your Kitto project that fires before store.
 
 Example:
@@ -40,7 +40,7 @@ end;
 ```
 
 
-## Second case: you want to show the calculated field on the screen ##
+#### Second case: you want to show the value of the calculated field at screen ####
 In this case you have to write a field rule in your Kitto project that fires at change of Name or Surname.
 
 Example:
