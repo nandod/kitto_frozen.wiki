@@ -1,6 +1,6 @@
 ### How to calculate a readonly stored field ###
 
-suppose you have a model Employee with field Name, Surname, Description. The user insert Name and Surname and the program must fill Description with Name + Surname.
+suppose you have a model Employee with field Name, Surname, Description. The user uploads Name and Surname and the program must fill Description with Name + Surname.
 
 You have to define a rule.
 
