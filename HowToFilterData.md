@@ -31,6 +31,7 @@ a more complex example: you want to show all records in case current user is a s
 ```yaml
 .....
 DefaultFilter: |
- ('%Auth:SYSTEM%' = 1 or (EMPLOYEEID in (select ID FROM EMPLOYEE where APPUSERID = '%Auth:USER_NAME%')))
+ ('%Auth:SYSTEM%' = 1 or 
+  (EMPLOYEEID in (select ID FROM EMPLOYEE where APPUSERID = '%Auth:USER_NAME%')))
 ```
 
