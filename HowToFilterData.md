@@ -17,20 +17,25 @@ For example, suppose that in your config.yaml file the login `ReadUserCommandTex
 
 Suppose in a model or view you want to show only records of current user.
 
-just write in the model or in the view:
+just write in the model or in the view the following code (implemented for a view):
 
 ```yaml
 .....
-DefaultFilter: |
-  (EMPLOYEEID in (select ID FROM EMPLOYEE where APPUSERID = '%Auth:USER_NAME%'))
+MainTable:
+.....
+  DefaultFilter: |
+    (EMPLOYEEID in (select ID FROM EMPLOYEE where APPUSERID = '%Auth:USER_NAME%'))
 ```
 
 where `%Auth:USER_NAME%` is a macro expanded by Kitto
 
 a more complex example: you want to show all records in case current user is a system user: 
+
 ```yaml
 .....
-DefaultFilter: |
+MainTable:
+.....
+  DefaultFilter: |
  ('%Auth:SYSTEM%' = 1 or 
   (EMPLOYEEID in (select ID FROM EMPLOYEE where APPUSERID = '%Auth:USER_NAME%')))
 ```
