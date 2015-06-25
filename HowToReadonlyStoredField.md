@@ -34,7 +34,7 @@ procedure TEmployeeCalcDescription.BeforeAdd(const ARecord: TKRecord);
 begin
   inherited;
   ARecord.FieldByName('Description').Value := 
-               ARecord.FieldByName('Surname').AsString + ' ' + ARecord.FieldByName('Name').AsString);
+    ARecord.FieldByName('Surname').AsString + ' ' + ARecord.FieldByName('Name').AsString);
 end;
 
 ```
