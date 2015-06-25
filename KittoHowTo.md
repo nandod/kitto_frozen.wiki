@@ -12,6 +12,7 @@ This page links to a growing collection of small articles about Kitto techniques
   * [How to upload files to the database](HowToUploadFilesToTheDatabase)
   * [How to autogenerate a view for a model] (HowToAutogenerateView)
   * [How to filter data in a reference] (HowToFilterReference)
+  * [How to filter data in a view] (HowToFilterData)
 
 
 ## User Interface ##
