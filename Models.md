@@ -52,7 +52,7 @@ A model can also have subnodes with additional attributes. For example:
   * `DatabaseRouter`: By default, a model is linked to the default database (`'Main'`) defined in `Config.yaml`. You can add the property: 
 ```
   DatabaseRouter: Static
-  DatabaseName: Other
+    DatabaseName: Other
 ```
 to link it to the `'Other'` database instead. This means that all read and write operations for that model are performed against the `'Other'` database (which must be defined in `Config.yaml` as well).
 
