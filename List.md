@@ -77,14 +77,21 @@ Filters:
   DisplayLabel: Choose Mom
   Items:
     DynaList: Mom
-      # CommandText must select the value field and
+      # CommandText - mandatory - must select the value field and
       # the display field as the first two fields.
       CommandText: |
-        select GIRL_ID, GIRL_NAME 
+        select GIRL_ID, GIRL_NAME  {query}
         from GIRL order by GIRL_NAME
-      # ExpressionTemplate should contain a {value} placeholder
+      # ExpressionTemplate - mandatory - should contain a {value} placeholder
       # for the value field selected by the CommandText.
       ExpressionTemplate: DOLL.MOM_ID = '{value}'
+      # QueryTemplate - mandatory - should contain '{queryValue}%' to allow incremental search
+      QueryTemplate: where GIRL_NAME like '{queryValue}%'
+      # AutoCompleteMinChars: not mandatory - default is 4 characters - number of characters before incremental search starts
+        AutoCompleteMinChars: 1
+      # Combo width - not mandatory
+        Width: 30
+
 ```
 ![Filter_Dynalist.png](https://github.com/nandod/kitto/blob/wiki/Filter_Dynalist.PNG)
 
