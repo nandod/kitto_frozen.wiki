@@ -80,12 +80,14 @@ Filters:
       # CommandText - mandatory - must select the value field and
       # the display field as the first two fields.
       CommandText: |
-        select GIRL_ID, GIRL_NAME  {query}
-        from GIRL order by GIRL_NAME
+        select GIRL_ID, GIRL_NAME  
+        from GIRL    {query}
+        order by GIRL_NAME
       # ExpressionTemplate - mandatory - should contain a {value} placeholder
       # for the value field selected by the CommandText.
       ExpressionTemplate: DOLL.MOM_ID = '{value}'
-      # QueryTemplate - mandatory - should contain '{queryValue}%' to allow incremental search
+      # QueryTemplate - mandatory to allow incremental search - should contain '{queryValue}%' - 
+      # it will be copied in {query} placeholder of Expression Template 
       QueryTemplate: where GIRL_NAME like '{queryValue}%'
       # AutoCompleteMinChars: not mandatory - default is 4 characters - number of characters before incremental search starts
         AutoCompleteMinChars: 1
