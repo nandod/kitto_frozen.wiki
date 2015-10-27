@@ -97,6 +97,24 @@ Filters:
 ```
 ![Filter_Dynalist.png](https://github.com/nandod/kitto/blob/wiki/Filter_Dynalist.PNG)
 
+
+Example of `DynaList` filter with a where condition:
+
+```yaml
+Filters:
+  DisplayLabel: Choose employee
+  Items:
+      DynaList: Employee
+        CommandText: |
+          select EMPLOYEE_ID, EMPLOYEE_NAME
+            from EMPLOYEE
+            where EMPLOYEE_ID in (%Auth:ALLOWED_USERS%)    {query}
+            order by EMPLOYEE_NAME
+        ExpressionTemplate: {Q}EMPL like '{value}'
+        QueryTemplate: and EMPLOYEE_NAME like '{queryValue}%'
+
+```
+
 Filters are applied to all contained controllers linked to the same ViewTable, meaning that if you have for example a grid and a chart, both are filtered and refreshed when you change filter criteria in the user interface.
 
 ## Customize Layout of filters ##
