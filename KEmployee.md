@@ -7,6 +7,9 @@ Use it together with the other example applications to explore Kitto and its fea
 
 Copying and renaming the application directory and the project within is the fastest way to create a new application.
 
+# Live Demo #
+[Click here to launch Live Demo of KEmployee](http://kitto.ethea.it/kitto/kemployee)
+
 # Features #
 
 The features of Kitto used by KEmployee are:
